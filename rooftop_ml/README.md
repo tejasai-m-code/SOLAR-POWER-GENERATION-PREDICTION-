@@ -1,4 +1,4 @@
-# SolaRizz Rooftop ML
+﻿# SolaRizz Rooftop ML
 
 Separate rooftop-stakeholder regression workflow. It does not replace the original eight-feature NASA POWER model or its FastAPI input contract.
 
@@ -9,8 +9,8 @@ Separate rooftop-stakeholder regression workflow. It does not replace the origin
 - Features use same-hour observed weather, not future weather forecasts.
 
 ## Dataset and preparation
-- Source: HKUST rooftop PV and weather data, Hong Kong, 2021–2023.
-- 27 site-level PV files were selected using matching metadata orientation (azimuth 0°, tilt 0°).
+- Source: HKUST rooftop PV and weather data, Hong Kong, 2021â€“2023.
+- 27 site-level PV files were selected using matching metadata orientation (azimuth 0Â°, tilt 0Â°).
 - Selected PV files contain 15-minute interval-energy readings; four complete intervals are summed to calculate hourly kWh.
 - Weather measurements are aggregated hourly. Rainfall is summed and other measurements are averaged.
 - Raw source archive (~296 MB) is not committed. Obtain `doi_10_5061_dryad_m37pvmd99__v20240908.zip` separately before rerunning the original notebook.
@@ -24,10 +24,18 @@ python -m venv .venv
 ```
 
 ## Evaluation snapshot
-XGBoost was selected by lowest validation MAE. Validation: MAE 2.8136 kWh, RMSE 7.1400 kWh, R² 0.6721. Existing chronological holdout: MAE 1.5529 kWh, RMSE 4.3076 kWh, R² 0.8795. This is the notebook's existing holdout, not a new independent deployment test.
+XGBoost was selected by lowest validation MAE. Validation: MAE 2.8136 kWh, RMSE 7.1400 kWh, RÂ² 0.6721. Existing chronological holdout: MAE 1.5529 kWh, RMSE 4.3076 kWh, RÂ² 0.8795. This is the notebook's existing holdout, not a new independent deployment test.
 
 ## Limitations
 This is Hong Kong demonstration data, not a locally validated Hyderabad model. Deviations are investigation signals, not proof of equipment faults. Keep the 11-feature rooftop schema separate from the original eight-feature model.
 
-## Artifact status for this commit
-This commit contains setup documentation, feature schema, metadata and the validation-comparison table. The executable notebook and serialized model binary are **not included in this commit**; they remain in the separately supplied `SolaRizz-Rooftop-ML.zip` handover. Do not use this documentation-only commit as a deployable model package.
+## Artifact status
+
+The rooftop ML notebook and fitted model artifacts are included in this repository.
+
+- `rooftop_ml.ipynb` contains the research and training workflow.
+- `rooftop_artifacts/rooftop_generation_model.ubj` is the native XGBoost model intended for FastAPI inference.
+- `rooftop_artifacts/rooftop_generation_model.pkl` is retained as the original research export.
+- The feature schema, metadata and validation-comparison CSV are also included.
+
+The original source dataset and large test-prediction CSV are intentionally not committed.

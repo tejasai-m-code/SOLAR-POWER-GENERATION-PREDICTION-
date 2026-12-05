@@ -1,7 +1,13 @@
-# Rooftop ML handover status
+﻿# Rooftop ML handover status
 
-Included in this Git commit: README, dataset interpretation notes, pinned requirements, input-feature schema, model metadata, and validation model-comparison CSV.
+The rooftop ML notebook and fitted model artifacts are now included in this repository.
 
-Not included: the 59-cell `rooftop_ml.ipynb`, the fitted XGBoost model binary, detailed test-prediction CSV, and the approximately 296 MB original source dataset. The notebook and fitted model are in the separately supplied `SolaRizz-Rooftop-ML.zip` handover package. The source dataset must be obtained separately.
+Included:
+- The 59-cell rooftop ML research and training notebook.
+- The native XGBoost UBJ model for FastAPI inference.
+- The original pickle model export for research reproducibility.
+- Feature schema, model metadata and validation comparison files.
 
-This folder is not yet a self-contained or deployable ML package until the notebook and trained model artifact are added.
+The original approximately 296 MB source dataset and large test-prediction CSV are intentionally not committed.
+
+The rooftop model remains separate from the original eight-feature Phase 1 model and its existing API contract.
