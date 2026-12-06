@@ -75,3 +75,68 @@ def predict(payload: PredictionInput, request: Request):
     data = DMatrix(row, feature_names=features, nthread=1)
     prediction = request.app.state.model.predict(data)[0]
     return PredictionOutput(predicted_generation=float(prediction))
+
+
+# Rooftop workflow (11 inputs) is deliberately separate from the original Phase-1 /predict contract.
+from pydantic import ConfigDict
+ROOFTOP_FEATURES = [
+    "Irradiance_W_m2", "Temperature_C", "Relative_Humidity_pct",
+    "Wind_Speed_m_s", "Sea_Level_Pressure_hPa", "Visibility_km",
+    "Rainfall_mm", "Hour", "Month", "DayOfYear", "Rated_Capacity_kW",
+]
+
+class RooftopPredictionInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    Irradiance_W_m2: float = Field(ge=0)
+    Temperature_C: float
+    Relative_Humidity_pct: float = Field(ge=0, le=100)
+    Wind_Speed_m_s: float = Field(ge=0)
+    Sea_Level_Pressure_hPa: float = Field(gt=0)
+    Visibility_km: float = Field(ge=0)
+    Rainfall_mm: float = Field(ge=0)
+    Hour: int = Field(ge=0, le=23)
+    Month: int = Field(ge=1, le=12)
+    DayOfYear: int = Field(ge=1, le=366)
+    Rated_Capacity_kW: float = Field(gt=0)
+
+
+@app.post("/api/rooftop/predict")
+def rooftop_predict(payload: RooftopPredictionInput, request: Request):
+    """Return an hourly estimate from same-hour observed weather; not a future forecast."""
+    from xgboost import Booster, DMatrix
+    model = getattr(request.app.state, "rooftop_model", None)
+    if model is None:
+        raise HTTPException(status_code=503, detail="Rooftop model is not loaded.")
+    values = payload.model_dump()
+    row = np.array([[values[name] for name in ROOFTOP_FEATURES]], dtype=np.float32)
+    prediction = max(0.0, float(model.predict(DMatrix(row, feature_names=ROOFTOP_FEATURES, nthread=1))[0]))
+    return {
+        "predicted_energy_kwh": prediction,
+        "unit": "kWh per hour",
+        "model": "Tuned XGBoost",
+        "is_estimate": True,
+        "uses_same_hour_observed_weather": True,
+    }
+
+
+@app.get("/api/weather")
+async def get_weather(latitude: float, longitude: float):
+    """Fetch current/hourly weather from Open-Meteo; this does not invoke the prediction model."""
+    import httpx
+    if not -90 <= latitude <= 90 or not -180 <= longitude <= 180:
+        raise HTTPException(status_code=422, detail="Invalid latitude or longitude.")
+    params = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "current": "temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation,surface_pressure,visibility,shortwave_radiation",
+        "hourly": "shortwave_radiation,temperature_2m,relative_humidity_2m,wind_speed_10m,precipitation,surface_pressure,visibility",
+        "forecast_days": 3,
+        "timezone": "auto",
+    }
+    try:
+        async with httpx.AsyncClient(timeout=15) as client:
+            response = await client.get("https://api.open-meteo.com/v1/forecast", params=params)
+            response.raise_for_status()
+        return response.json()
+    except httpx.HTTPError as exc:
+        raise HTTPException(status_code=502, detail="Weather provider unavailable.") from exc
