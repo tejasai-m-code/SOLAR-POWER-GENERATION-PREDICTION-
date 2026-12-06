@@ -2,7 +2,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 import numpy as np
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
@@ -37,6 +37,14 @@ async def lifespan(app: FastAPI):
         raise RuntimeError("Saved model feature names must match the API schema.")
     app.state.model = model
     app.state.features = features
+
+    # Load the separate 11-feature rooftop model without changing Phase 1.
+    rooftop_path = Path(__file__).resolve().parents[1] / "rooftop_ml" / "rooftop_artifacts" / "rooftop_generation_model.ubj"
+    rooftop_model = Booster(params={"nthread": 1}, model_file=rooftop_path)
+    rooftop_features = rooftop_model.feature_names
+    if rooftop_features != ROOFTOP_FEATURES:
+        raise RuntimeError("Saved rooftop model feature names must match the 11-feature API schema.")
+    app.state.rooftop_model = rooftop_model
     yield
 
 
