@@ -3,7 +3,10 @@
   "framework": "fastapi",
   "functions": {
     "app/main.py": {
-      "includeFiles": "phase1_artifacts/solar_generation_model.ubj",
+      "includeFiles": [
+        "phase1_artifacts/solar_generation_model.ubj",
+        "rooftop_ml/rooftop_artifacts/rooftop_generation_model.ubj"
+      ],
       "excludeFiles": "{**/*.csv,**/*.ipynb,solar_*.pkl,phase1_artifacts/solar_generation_model.pkl,tests/**,postman/**}"
     }
   }
