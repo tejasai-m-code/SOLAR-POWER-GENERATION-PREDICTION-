@@ -3,6 +3,7 @@ from pathlib import Path
 
 import numpy as np
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, ConfigDict, Field
@@ -52,6 +53,14 @@ app = FastAPI(
     title="SolaRizz API",
     description="Solar Power Generation Prediction and Performance Deviation Analysis",
     lifespan=lifespan,
+)
+
+# Permit the separate local static frontend to call FastAPI during development.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5500", "http://127.0.0.1:5500"],
+    allow_methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type"],
 )
 
 
