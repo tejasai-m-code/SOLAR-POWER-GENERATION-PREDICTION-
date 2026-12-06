@@ -27,3 +27,19 @@ The original research notebook is [code.ipynb](code.ipynb). Use [kaggle/solarizz
 5. Click **Save Version**, choose **Save & Run All**, and wait for the run to complete. Check the saved version's output before changing visibility.
 6. Use **Share** or the notebook visibility setting to make the notebook public. If Kaggle requires public input access for reproducibility, review the dataset's sharing permissions before changing its visibility.
 7. Copy the saved notebook's URL and open it in a signed-out or private browser window to confirm that a reviewer can access it. Use that URL for your submission.
+
+
+## Latest frontend and rooftop API checkpoint
+
+The current two-page frontend is in [frontend](frontend/README.md). Serve it locally from that folder with `python -m http.server 5500`; start the API from the repository root with `python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000`.
+
+The API now keeps two independent model contracts:
+- `POST /predict`: original Phase-1 model, eight features.
+- `POST /api/rooftop/predict`: rooftop model, eleven features, same-hour observed weather.
+- `GET /api/weather?latitude=...&longitude=...`: separate Open-Meteo weather retrieval.
+
+The rooftop model artifact is loaded from `rooftop_ml/rooftop_artifacts/rooftop_generation_model.ubj`. The original Phase-1 artifact and endpoint are unchanged. The Vercel function configuration includes both model artifacts.
+
+The household profile, consumption, meter readings, bill history, alerts, calendar and saved prediction history areas are currently frontend interfaces only. Their persistence is reserved for the separate SQL/TiDB implementation. This repository checkpoint does not introduce SQLite and does not include database credentials or SQL migrations.
+
+See [the integration checkpoint](docs/FRONTEND_BACKEND_INTEGRATION.md) for scope, model limitations, assets and remaining verification work. The rooftop model is trained on selected Hong Kong data and has not been locally validated for Hyderabad; same-hour weather predictions are not a validated future forecast.
