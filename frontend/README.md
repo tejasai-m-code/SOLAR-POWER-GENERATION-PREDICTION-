@@ -1,34 +1,48 @@
-# SolaRizz — Frontend Preview
+# SolaRizz frontend
 
-Student-friendly frontend built with plain HTML, CSS, JavaScript and optional GSAP animations. It uses the **approved SolaRizz V2 hero and footer assets**, not the Cofounder media files.
+The SolaRizz frontend is a static, two-page HTML/CSS/JavaScript application. It keeps the original three project feature cards and visual identity, and adds a dedicated rooftop prediction dashboard.
 
-## Preview
+## Pages
 
-From the `SolaRizz-frontend` folder run:
+- `index.html` — project landing page, hero media, navigation, project overview, process, insights and links to the dashboard.
+- `dashboard.html` — 11-feature rooftop prediction form, model evaluation summary, comparison/history empty states, and household analytics / bill / calendar interfaces.
+
+## Run locally
+
+Start the FastAPI service from the repository root in one terminal:
 
 ```sh
+python -m pip install -r requirements.txt
+python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+```
+
+In a second terminal, serve the frontend directory:
+
+```sh
+cd frontend
 python -m http.server 5500
 ```
 
-Open `http://localhost:5500/`. This is a standalone frontend preview; no build step or npm installation is required. GSAP and ScrollTrigger currently load from a public CDN; the page remains usable without them. Internet access is required for those entrance animations unless you bundle approved local copies.
+Open `http://127.0.0.1:5500/` and `http://127.0.0.1:5500/dashboard.html`.
 
-## Current scope
+The dashboard uses `http://127.0.0.1:8000` by default. Set `window.SOLARIZZ_API_BASE` before `js/integration.js` loads when the API is served from another origin.
 
-- Responsive transparent-to-solid glass navigation.
-- Approved animated hero (WebM / MP4) with poster and reduced-motion fallback.
-- Product features, process, insights, responsive sections, custom solar footer.
-- Frontend-only input validation for the eight XGBoost features.
-- Illustrative charts **clearly marked as illustrations**.
-- **No FastAPI calls or real predictions yet.** The prediction workspace is intentionally labeled FRONTEND PREVIEW MODE.
+## API boundaries
 
-## Future FastAPI integration
+- `POST /predict` remains the original Phase-1 XGBoost model with its eight-feature input contract.
+- `POST /api/rooftop/predict` is a separate 11-feature rooftop model endpoint.
+- `GET /api/weather?latitude=...&longitude=...` retrieves current and hourly Open-Meteo weather data. Weather retrieval does not itself generate a solar prediction.
+- The rooftop model uses same-hour observed weather inputs. Its endpoint does not claim a validated future forecast.
+- The rooftop model was trained using selected HKUST rooftop PV/weather data from Hong Kong (2021–2023) and has not been locally validated for Hyderabad.
 
-The existing backend exposes `POST /predict` with eight fields. During the next approved phase, replace the frontend-only submit handler with an API call. Do not assign a physical unit to `predicted_generation` until the source data's target unit is verified. For deviations, compare against actual measurements only when genuinely available; deviations are not automatically equipment faults.
+## SQL-dependent dashboard sections
 
-## Reference specifications
+Household profiles, consumption records, meter readings, bill estimates/history, saved alerts, calendar records and prediction history are included as UI concepts only in this checkpoint. Their persistence is intentionally not implemented here. No SQLite code or local database is used. Connect these features only after the project's SQL/TiDB data layer is ready.
 
-Source guidelines: `DESIGN.md`, `top_buttons.md`, `scroll.md`, `GSAP.zip`, and the Cofounder reference screenshot/archive. Only selected *visual conventions* were adapted. The centered sun scroll indicator was **not** deployed globally because it would overlap the functional forms; it remains a separately specifiable future component.
+The household forms display a clear pending message and do not claim that records were saved. No sample consumption, billing or calendar records are fabricated.
 
-## Brand and licensing
+## Assets and verification
 
-The supplied custom images/videos are used as provided. Reference-site images, logos, and fonts were **not** copied into this frontend. System sans-serif fallbacks avoid distributing proprietary reference fonts.
+The homepage points to the hero video already present in the repository (`assets/hero/solarizz-hero-refined.mp4`) so it does not reference a missing file. The newer `solarizz-hero-final.mp4` from the integration ZIP is not yet in this Git checkpoint. The alpha mask uses the existing `solarizz-hero-transparent.png` asset.
+
+GSAP and ScrollTrigger are loaded from a public CDN for optional entrance animations. The pages and forms are authored without a build step or npm dependency. Manual Chrome visual QA and live API smoke tests should be completed before treating this branch as production-approved.
