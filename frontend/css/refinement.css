@@ -1,7 +1,4 @@
-@font-face{font-family:"DM Sans";src:url("../assets/fonts/DM-Sans-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
-@font-face{font-family:"IBM Plex Mono";src:url("../assets/fonts/IBM-Plex-Mono-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
 /* SolaRizz hero and navigation refinement: no unrelated page redesign */
-@font-face{font-family:"Departure Mono";src:url("../assets/fonts/DepartureMono-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
 :root{--hero-content-width:560px}
 .site-header,.site-header[data-scrolled="true"]{background:transparent!important;border-bottom-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .site-header{height:80px}
@@ -42,7 +39,7 @@
 
 body{font-family:"DM Sans",Arial,Helvetica,sans-serif}
 .hero{background:#fff}
-.hero-scene{-webkit-mask-image:url("../assets/hero/solarizz-hero-pixel-mask.png");mask-image:url("../assets/hero/solarizz-hero-pixel-mask.png");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+.hero-scene{-webkit-mask-image:url("../assets/hero/solarizz-hero-transparent.png");mask-image:url("../assets/hero/solarizz-hero-transparent.png");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 @media(max-width:650px){.hero-scene{-webkit-mask-size:100% 100%;mask-size:100% 100%}}
 
 /* HERO EDGE V7 — retain the approved alpha pixels, eliminate blue/grey fill.
@@ -67,8 +64,8 @@ body{font-family:"DM Sans",Arial,Helvetica,sans-serif}
   overflow: visible;
   background: transparent !important;
   /* PNG contains binary transparency: holes reveal the white hero/next section. */
-  -webkit-mask-image: url("../assets/hero/solarizz-hero-pixel-mask.png");
-  mask-image: url("../assets/hero/solarizz-hero-pixel-mask.png");
+  -webkit-mask-image: url("../assets/hero/solarizz-hero-transparent.png");
+  mask-image: url("../assets/hero/solarizz-hero-transparent.png");
   -webkit-mask-mode: alpha;
   mask-mode: alpha;
   -webkit-mask-size: cover;
