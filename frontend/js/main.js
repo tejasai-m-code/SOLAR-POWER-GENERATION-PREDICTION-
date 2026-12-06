@@ -4,7 +4,8 @@ const menuButton = document.getElementById("menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
 
 function updateHeader() {
-  header.dataset.scrolled = window.scrollY > 24 ? "true" : "false";
+  header.dataset.scrolled = "false";
+  header.classList.toggle("over-light", window.scrollY > Math.max(0, document.querySelector(".hero").offsetHeight - 120));
 }
 function closeMenu() {
   menuButton.setAttribute("aria-expanded", "false");
@@ -51,37 +52,6 @@ function updateHeroVideo() {
 }
 reducedMotion.addEventListener("change", updateHeroVideo);
 updateHeroVideo();
-
-/* Frontend-only form validation: never fabricate a model result */
-const predictionForm = document.getElementById("prediction-form");
-const formFeedback = document.getElementById("form-feedback");
-const integerFields = ["Hour", "Month", "DayOfYear"];
-const fieldRanges = {
-  ALLSKY_SFC_SW_DWN: [0, Infinity], RH2M: [0, 100], WS10M: [0, Infinity],
-  Hour: [0, 23], Month: [1, 12], DayOfYear: [1, 366]
-};
-predictionForm.addEventListener("submit", function (event) {
-  event.preventDefault();
-  let invalidCount = 0;
-  predictionForm.querySelectorAll("input").forEach(function (input) {
-    const value = input.value.trim();
-    const number = Number(value);
-    const range = fieldRanges[input.name];
-    const invalid = value === "" || !Number.isFinite(number) ||
-      (range && (number < range[0] || number > range[1])) ||
-      (integerFields.includes(input.name) && !Number.isInteger(number));
-    input.classList.toggle("invalid", Boolean(invalid));
-    input.setAttribute("aria-invalid", String(Boolean(invalid)));
-    if (invalid) invalidCount++;
-  });
-  if (invalidCount) {
-    formFeedback.textContent = `Please correct ${invalidCount} highlighted input${invalidCount > 1 ? "s" : ""}.`;
-    formFeedback.classList.add("is-error");
-  } else {
-    formFeedback.textContent = "All eight inputs are valid. Live predictions will be available after FastAPI integration.";
-    formFeedback.classList.remove("is-error");
-  }
-});
 
 /* Footer year */
 document.getElementById("current-year").textContent = new Date().getFullYear();
