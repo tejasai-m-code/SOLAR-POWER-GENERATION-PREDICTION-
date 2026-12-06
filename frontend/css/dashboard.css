@@ -1,0 +1,133 @@
+/* Dedicated prediction dashboard: shared SolaRizz tokens, separate analytics layout. */
+.dashboard-page{background:#fff}
+.dashboard-hero{position:relative;overflow:hidden;padding:145px 0 82px;background:linear-gradient(112deg,#f2f9ff 0%,#eaf5ff 48%,#eff7ec 100%);border-bottom:1px solid #dce9e8}
+.dashboard-hero:before,.dashboard-hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.dashboard-hero:before{width:560px;height:560px;right:-125px;top:-250px;background:radial-gradient(circle,#d3edff 0%,#d3edff55 46%,transparent 70%)}
+.dashboard-hero:after{width:410px;height:410px;left:-230px;bottom:-300px;background:radial-gradient(circle,#e2f2c9 0%,#e2f2c955 48%,transparent 72%)}
+.dashboard-hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;min-height:390px}
+.dashboard-hero-copy{max-width:650px}
+.dashboard-hero-copy .eyebrow{color:#718b8d;margin-bottom:22px}
+.dashboard-hero-copy h1{font-size:clamp(48px,5.3vw,76px);line-height:1.04;letter-spacing:-.07em;font-weight:560;color:#30464d;margin:0 0 23px}
+.dashboard-hero-copy>p:not(.eyebrow){max-width:570px;color:#637a81;font-size:16px;line-height:1.8;margin:0}
+.dashboard-hero-copy .button{margin-top:28px}
+.dashboard-hero-art{min-height:340px;position:relative;display:grid;place-items:center}
+.dashboard-sun-halo{width:210px;height:210px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#ffe9a9 0%,#f6d779 26%,#f4d77977 48%,#f4d77900 73%);box-shadow:0 0 90px #ecc76b35}
+.dashboard-sun-halo span{font-size:110px;line-height:1;color:#eeb64c;text-shadow:0 0 38px #e9bc5c70}
+.dashboard-orbit{position:absolute;border:1px solid #8db9c75e;border-radius:50%;transform:rotate(-18deg)}
+.orbit-one{width:325px;height:145px}
+.orbit-two{width:380px;height:190px;transform:rotate(32deg)}
+.dashboard-hero-caption{position:absolute;right:4px;bottom:14px;color:#7d9995;text-align:right;font:700 9px/1.8 "IBM Plex Mono",Consolas,monospace;letter-spacing:.16em}
+.dashboard-availability{grid-column:1/-1;display:inline-flex;align-items:center;gap:10px;justify-self:start;margin-top:16px;border:1px solid #d6e3d9;background:#ffffffa8;border-radius:100px;padding:10px 14px;color:#6e8580;font:700 10px "IBM Plex Mono",Consolas,monospace;letter-spacing:.1em}
+.availability-dot{width:7px;height:7px;border-radius:50%;background:#d8a94e;box-shadow:0 0 0 4px #d8a94e25}
+
+.dashboard-facts{padding:30px 0;background:#fbfcfa;border-bottom:1px solid #e3ebe7}
+.dashboard-facts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dashboard-fact{min-height:108px;padding:18px 22px;border:1px solid #e0e9e5;border-radius:9px;background:#fff;display:flex;flex-direction:column;gap:5px}
+.dashboard-fact-label{font:700 9px "IBM Plex Mono",Consolas,monospace;letter-spacing:.15em;color:#8a9d98}
+.dashboard-fact strong{font-size:20px;letter-spacing:-.04em;color:#3b5558;font-weight:650}
+.dashboard-fact small{font-size:11px;color:#859590}
+
+.dashboard-workspace{padding:112px 0 118px;background:#fff}
+.dashboard-section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.dashboard-section-heading h2{font-size:clamp(40px,4.2vw,61px);line-height:1.1;letter-spacing:-.06em;font-weight:550;color:#334a50;margin:17px 0 0}
+.dashboard-section-heading>p{max-width:470px;color:#728489;font-size:13px;line-height:1.8;margin:0 0 5px}
+.dashboard-columns{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(320px,.78fr);gap:17px;align-items:stretch}
+.dashboard-input-panel,.dashboard-result-panel{border:1px solid #dbe6e2;border-radius:13px;padding:28px;background:#fbfcf9}
+.dashboard-input-panel .panel-heading,.dashboard-result-panel .panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dashboard-input-panel .panel-heading h3,.dashboard-result-panel .panel-heading h3{font-size:21px;letter-spacing:-.04em;font-weight:650;color:#3a5253;margin:0}
+.dashboard-input-panel .panel-badge,.dashboard-result-panel .panel-badge{flex-shrink:0}
+.dashboard-input-panel .panel-subtitle{max-width:570px;margin:12px 0 24px;color:#72827f;font-size:12px;line-height:1.7}
+.dashboard-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 16px}
+.dashboard-form-grid label{display:flex;flex-direction:column;gap:5px;color:#435a59;font-size:12px;font-weight:650}
+.dashboard-form-grid label small{font:10px "IBM Plex Mono",Consolas,monospace;letter-spacing:-.02em;color:#879994}
+.dashboard-form-grid input{width:100%;height:43px;padding:0 12px;border:1px solid #d5e1dc;border-radius:7px;background:#fff;color:#354d4c;font:13px "DM Sans",Arial,sans-serif;outline:none;transition:border .18s,box-shadow .18s}
+.dashboard-form-grid input:focus{border-color:#61a6d0;box-shadow:0 0 0 3px #8cc9e92e}
+.dashboard-form-grid input.invalid{border-color:#cc6259;box-shadow:0 0 0 2px #cc625922}
+.dashboard-form-actions{display:flex;align-items:center;gap:18px;margin-top:25px}
+.dashboard-form-actions .button{cursor:pointer;min-height:46px}
+.dashboard-reset{border:0;background:transparent;color:#6e8582;font-size:12px;font-weight:650;cursor:pointer;padding:10px}
+.dashboard-reset:hover{color:#197fba}
+.dashboard-form-feedback{min-height:20px;margin:14px 0 0;color:#557b6c;font-size:12px;line-height:1.6}
+.dashboard-form-feedback.is-error{color:#ad4842}
+.dashboard-form-feedback.is-pending{color:#8a713f}
+
+.dashboard-result-panel{background:linear-gradient(150deg,#f0f8f0,#eaf5f1);border-color:#d5e5dc;display:flex;flex-direction:column}
+.dashboard-result-panel .panel-badge.neutral{background:#e6ece8;color:#6f817c}
+.dashboard-result-empty{display:flex;flex-direction:column;align-items:flex-start;padding:42px 5px 30px}
+.dashboard-result-sun{font-size:64px;line-height:1;margin:0 0 28px;color:#edbd59;text-shadow:0 0 36px #e8c4696b}
+.dashboard-result-empty .result-label{color:#759087}
+.dashboard-result-value{font-size:54px;font-weight:650;letter-spacing:-.065em;color:#405a55;margin:12px 0 9px}
+.dashboard-result-value span{font-size:17px;letter-spacing:0;color:#82988e;font-weight:500}
+.dashboard-result-empty p{max-width:380px;margin:0;color:#6f857c;font-size:12px;line-height:1.8}
+.dashboard-result-meta{margin-top:auto;padding-top:20px;border-top:1px solid #d0e0d4;display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
+.dashboard-result-meta div{display:flex;flex-direction:column;gap:5px}
+.dashboard-result-meta span{font:700 9px "IBM Plex Mono",Consolas,monospace;letter-spacing:.1em;color:#8a9e95}
+.dashboard-result-meta strong{color:#527064;font-size:12px;font-weight:650}
+.dashboard-no-fabrication{margin:19px 0 0;padding-top:14px;border-top:1px dashed #cbded2;color:#7b8f86;font-size:10px;line-height:1.65}
+
+.dashboard-analysis{padding:104px 0 112px;background:#eaf5fb;border-top:1px solid #e0edf0}
+.dashboard-analysis .dashboard-section-heading{margin-bottom:35px}
+.dashboard-analysis-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.dashboard-empty-card{padding:25px 28px 27px;border:1px solid #d1e2e7;border-radius:12px;background:#ffffffd9;min-height:280px}
+.dashboard-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dashboard-card-top h3{font-size:19px;letter-spacing:-.04em;color:#3d575d;margin:0}
+.dashboard-card-top span{font:700 9px "IBM Plex Mono",Consolas,monospace;letter-spacing:.13em;color:#91a5a5}
+.dashboard-chart-empty{min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px 20px 10px}
+.empty-chart-icon{display:grid;place-items:center;width:50px;height:50px;border:1px solid #d3e4e4;border-radius:50%;color:#81afba;font-size:27px;margin-bottom:13px}
+.dashboard-chart-empty strong{font-size:13px;color:#567176}
+.dashboard-chart-empty p{max-width:310px;margin:7px 0 0;color:#91a3a3;font-size:11px;line-height:1.7}
+
+.dashboard-performance{padding:110px 0 95px;background:#fff}
+.dashboard-performance .dashboard-section-heading{margin-bottom:36px}
+.dashboard-metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.dashboard-metric{padding:24px 26px;border:1px solid #e0e9e5;border-radius:10px;background:#fcfdfa}
+.dashboard-metric>span{display:block;color:#8b9c96;font:700 9px "IBM Plex Mono",Consolas,monospace;letter-spacing:.13em}
+.dashboard-metric strong{display:block;margin:12px 0 4px;color:#3b5d5b;font-size:34px;letter-spacing:-.055em;font-weight:650}
+.dashboard-metric strong small{font-size:14px;font-weight:500;letter-spacing:0;color:#849891}
+.dashboard-metric p{margin:0;color:#849691;font-size:11px}
+.dashboard-metrics-note{margin:17px 0 0;color:#91a09b;font-size:10px;line-height:1.7}
+
+.dashboard-model-note{padding:100px 0 112px;background:#f6f8f3;border-top:1px solid #e2e9e2}
+.dashboard-model-note-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:10%;align-items:center}
+.dashboard-model-note h2{margin:18px 0 0;font-size:clamp(37px,4vw,56px);line-height:1.12;letter-spacing:-.06em;font-weight:550;color:#3a5354}
+.model-note-copy p{color:#6b807c;font-size:13px;line-height:1.85;margin:0 0 16px}
+.model-note-copy .text-link{display:inline-flex;margin-top:7px;color:#237eaa;font-weight:650;font-size:12px}
+.model-note-copy .text-link span{margin-left:8px}
+
+@media(max-width:1000px){
+  .dashboard-columns{grid-template-columns:1fr}
+  .dashboard-result-panel{min-height:420px}
+  .dashboard-result-empty{padding:30px 4px}
+  .dashboard-section-heading{align-items:flex-start;flex-direction:column;gap:19px}
+  .dashboard-section-heading>p{max-width:680px}
+}
+@media(max-width:800px){
+  .dashboard-hero{padding:125px 0 58px}
+  .dashboard-hero-inner{grid-template-columns:1fr;min-height:0}
+  .dashboard-hero-copy h1{font-size:clamp(45px,10vw,65px)}
+  .dashboard-hero-art{min-height:240px;margin:5px 0 0}
+  .dashboard-sun-halo{width:155px;height:155px}
+  .dashboard-sun-halo span{font-size:82px}
+  .orbit-one{width:250px;height:115px}
+  .orbit-two{width:290px;height:145px}
+  .dashboard-hero-caption{right:8%;bottom:0}
+  .dashboard-availability{margin-top:22px}
+  .dashboard-facts-grid{grid-template-columns:1fr}
+  .dashboard-fact{min-height:0}
+  .dashboard-workspace,.dashboard-performance{padding:80px 0}
+  .dashboard-analysis{padding:80px 0}
+  .dashboard-analysis-grid,.dashboard-metrics-grid{grid-template-columns:1fr}
+  .dashboard-model-note{padding:80px 0}
+  .dashboard-model-note-inner{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:560px){
+  .dashboard-hero-copy .eyebrow{font-size:9px}
+  .dashboard-form-grid{grid-template-columns:1fr}
+  .dashboard-input-panel,.dashboard-result-panel{padding:21px}
+  .dashboard-input-panel .panel-heading h3,.dashboard-result-panel .panel-heading h3{font-size:18px}
+  .dashboard-form-actions{flex-wrap:wrap;gap:10px}
+  .dashboard-result-value{font-size:47px}
+  .dashboard-empty-card{padding:20px}
+  .dashboard-section-heading h2{font-size:40px}
+  .dashboard-card-top{align-items:flex-start;flex-direction:column}
+}

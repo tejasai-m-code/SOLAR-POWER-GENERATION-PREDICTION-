@@ -1,0 +1,101 @@
+/* SolaRizz hero and navigation refinement: no unrelated page redesign */
+:root{--hero-content-width:560px}
+.site-header,.site-header[data-scrolled="true"]{background:transparent!important;border-bottom-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.site-header{height:80px}
+.brand,.site-header[data-scrolled="true"] .brand{font-family:"Departure Mono","Courier New",monospace;font-size:24px;font-weight:400;letter-spacing:-.055em;gap:0;color:#fff;text-shadow:0 1px 5px #17486555}
+.brand-rizz{font-weight:400}.brand-dot,.site-header[data-scrolled="true"] .brand-dot{color:#c8f779}
+.desktop-navigation a:not(.header-cta),.header-cta{font-weight:450;font-size:14px;letter-spacing:0}
+.nav-glass-group,.nav-glass-single{background:#ffffff28;border-color:#ffffff50;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+/* When the fixed transparent header passes over white content, change text, not the header background. */
+.site-header.over-light .brand{color:#314f56;text-shadow:none}.site-header.over-light .brand-dot{color:#2d90ce}
+.site-header.over-light .nav-glass-group,.site-header.over-light .nav-glass-single{background:#f3f6f3c9;color:#34434a;border-color:#dae2df;box-shadow:0 1px 5px #1e374015}
+.site-header.over-light .nav-separator{background:#667b7855}
+.site-header.over-light .header-cta{background:#263338;color:#fff}
+.site-header.over-light .menu-toggle{background:#f3f6f3e8;border-color:#9dafac}
+.site-header.over-light .menu-toggle span{background:#3c555c}
+/* Hero video is clipped; the organic transition is a separate sibling that may extend outside. */
+.hero{height:auto;min-height:100svh;max-height:none;overflow:visible;background:#58b4ef;isolation:isolate;display:flex;align-items:flex-start}
+.hero-scene{overflow:hidden;inset:0;z-index:-1}
+.hero-content{width:min(var(--max-width),calc(100% - 88px));padding-top:clamp(132px,17vh,176px);padding-bottom:150px;position:relative;z-index:3;pointer-events:none}
+.hero-content>*{pointer-events:auto}
+.hero h1{font-size:clamp(44px,4.3vw,61px)!important;max-width:600px;line-height:1.13;letter-spacing:-.043em;font-weight:440;margin-bottom:22px;text-shadow:0 2px 12px #15425f50}
+.hero-description{max-width:505px;font-size:17px;line-height:1.58;font-weight:400;margin-bottom:0}
+.hero-eyebrow{font-weight:500;font-size:10px;letter-spacing:.13em;margin-bottom:18px}
+.hero-actions{margin-top:22px;gap:12px}
+.hero-actions .button{font-size:13px;font-weight:500;min-height:45px;gap:16px}
+.hero-label{position:static;top:auto;left:auto;margin-top:29px;font-size:9px;letter-spacing:.1em;font-weight:500}
+.scroll-nudge{right:4.5%;bottom:85px;z-index:4}
+.hero-bottom-dots{display:none}
+.hero-edge{position:absolute;left:0;right:0;top:calc(100% - 82px);height:125px;pointer-events:none;z-index:2;overflow:visible}
+.hero-edge img{width:100%;height:100%;object-fit:cover;object-position:bottom;display:block;image-rendering:pixelated;mask-image:linear-gradient(to bottom,transparent 0%,#000 35%,#000 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 35%,#000 100%)}
+/* The artwork's pixel-dispersal layer is visible outside the background-media rectangle. */
+.intro-section{position:relative;padding-top:155px}
+@media(min-width:1400px){.hero-content{padding-bottom:165px}}
+@media(max-width:1080px){.hero h1{font-size:clamp(43px,5.3vw,58px)!important}}
+@media(max-width:900px){.site-header{height:76px}.desktop-navigation{display:none}.mobile-navigation{display:flex}.hero-content{padding-top:clamp(132px,17vh,175px)}.hero h1{max-width:600px}}
+@media(max-width:650px){.hero{min-height:100svh;height:auto;max-height:none}.hero-content{width:calc(100% - 38px);padding-top:clamp(136px,18vh,170px);padding-bottom:160px}.hero h1{font-size:clamp(37px,9.7vw,49px)!important;line-height:1.13;letter-spacing:-.04em}.hero-description{font-size:15px;max-width:410px;line-height:1.55}.hero-actions{gap:10px}.hero-actions .button{font-size:12px;white-space:normal}.hero-label{font-size:8px;margin-top:25px}.hero-edge{top:calc(100% - 72px);height:110px}.intro-section{padding-top:130px}.brand{font-size:21px}.mobile-navigation .header-cta{font-size:12px}}
+@media(max-width:390px){.hero-content{padding-bottom:135px}.hero h1{font-size:36px!important}.hero-actions{flex-direction:column;align-items:flex-start}.hero-actions .button{width:auto}.hero-edge{height:95px}}
+@media(prefers-reduced-motion:reduce){.hero-video{display:none}.hero-static{display:block}}
+
+body{font-family:"DM Sans",Arial,Helvetica,sans-serif}
+.hero{background:#fff}
+.hero-scene{-webkit-mask-image:url("../assets/hero/solarizz-hero-transparent.png");mask-image:url("../assets/hero/solarizz-hero-transparent.png");-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+@media(max-width:650px){.hero-scene{-webkit-mask-size:100% 100%;mask-size:100% 100%}}
+
+/* HERO EDGE V7 — retain the approved alpha pixels, eliminate blue/grey fill.
+   The mask must use the same "cover" scaling as the 1640x874 hero video.
+   Never stretch the alpha mask independently of the video. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  background: #fff;
+  z-index: 1;
+}
+.hero-scene {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: -48px;
+  left: 0;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+  overflow: visible;
+  background: transparent !important;
+  /* PNG contains binary transparency: holes reveal the white hero/next section. */
+  -webkit-mask-image: url("../assets/hero/solarizz-hero-transparent.png");
+  mask-image: url("../assets/hero/solarizz-hero-transparent.png");
+  -webkit-mask-mode: alpha;
+  mask-mode: alpha;
+  -webkit-mask-size: cover;
+  mask-size: cover;
+  -webkit-mask-position: center center;
+  mask-position: center center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+.hero-video, .hero-static {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+/* Previous overlay had a dark blue *bottom* gradient reaching the edge.
+   Fade shading out above the dispersion, preserving all original pixel colors. */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #103d63b8 0%, #12528282 32%, #24689e14 69%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 56%, transparent 82%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 56%, transparent 82%);
+  pointer-events: none;
+}
+.hero-content { position: relative; z-index: 3; }
+.hero-edge { display: none !important; }
+.intro-section { position: relative; z-index: 0; background: #fff; }
+@media (max-width: 650px) {
+  .hero-scene { bottom: -36px; }
+}
