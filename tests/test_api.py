@@ -98,3 +98,55 @@ def test_non_finite_input(client, sample, literal):
     response = client.post("/predict", content=body, headers={"Content-Type": "application/json"})
     assert response.status_code == 422
     assert response.json()["detail"][0]["loc"] == ["body", "T2M"]
+
+
+def test_rooftop_prediction_is_separate_contract(client):
+    payload = {
+        "Irradiance_W_m2": 420.0,
+        "Temperature_C": 27.0,
+        "Relative_Humidity_pct": 58.0,
+        "Wind_Speed_m_s": 2.1,
+        "Sea_Level_Pressure_hPa": 1012.0,
+        "Visibility_km": 10.0,
+        "Rainfall_mm": 0.0,
+        "Hour": 12,
+        "Month": 5,
+        "DayOfYear": 120,
+        "Rated_Capacity_kW": 5.0,
+    }
+    response = client.post("/api/rooftop/predict", json=payload)
+    assert response.status_code == 200
+    result = response.json()
+    assert isinstance(result["predicted_energy_kwh"], float)
+    assert result["unit"] == "kWh per hour"
+    assert result["is_estimate"] is True
+    assert result["uses_same_hour_observed_weather"] is True
+
+
+def test_rooftop_prediction_rejects_missing_feature(client):
+    payload = {
+        "Irradiance_W_m2": 420.0,
+        "Temperature_C": 27.0,
+        "Relative_Humidity_pct": 58.0,
+        "Wind_Speed_m_s": 2.1,
+        "Sea_Level_Pressure_hPa": 1012.0,
+        "Visibility_km": 10.0,
+        "Rainfall_mm": 0.0,
+        "Hour": 12,
+        "Month": 5,
+        "DayOfYear": 120,
+    }
+    response = client.post("/api/rooftop/predict", json=payload)
+    assert response.status_code == 422
+
+
+def test_rooftop_prediction_cors_preflight(client):
+    response = client.options(
+        "/api/rooftop/predict",
+        headers={
+            "Origin": "http://localhost:5500",
+            "Access-Control-Request-Method": "POST",
+        },
+    )
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == "http://localhost:5500"
