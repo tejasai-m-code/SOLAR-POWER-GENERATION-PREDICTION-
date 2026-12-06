@@ -17,7 +17,7 @@ SolaRizz is a FastAPI prediction API. Vercel's FastAPI preset serves the ASGI ap
 
 Import the existing GitHub repository in the authorized Vercel scope, or use its existing Vercel project. If Vercel cannot list the repository, grant its GitHub App access to this repository. Let Vercel build the project and use its reported production domain. Future pushes to `main` redeploy when the Git integration is enabled.
 
-Function configuration includes the portable model and its embedded feature order. The deployment excludes notebook, training CSV, and legacy model files. Local, notebook, and test dependencies are in `requirements-dev.txt`.
+Function configuration explicitly includes both `phase1_artifacts/solar_generation_model.ubj` and `rooftop_ml/rooftop_artifacts/rooftop_generation_model.ubj`. The original eight-feature Phase-1 endpoint remains `POST /predict`; the rooftop model is exposed separately at `POST /api/rooftop/predict` with its 11-feature schema. The deployment excludes notebook, training CSV, and legacy model files. Local, notebook, and test dependencies are in `requirements-dev.txt`.
 
 ## Local verification
 
@@ -57,4 +57,4 @@ Open `http://127.0.0.1:8000/docs` after startup. The four entry points are `GET 
 
 Use Vercel build logs to diagnose dependency installation or function size errors. If startup fails, check runtime logs for missing portable model or incompatible Linux native libraries. If the deployment returns an authentication page, check deployment protection for this project's production domain before submitting it.
 
-The model estimates generation using same-hour weather observations. The generation timestamp convention and physical target unit remain unverified.
+The Phase-1 model estimates generation using same-hour weather observations. The generation timestamp convention and physical target unit remain unverified. The separate rooftop model returns an hourly kWh estimate from same-hour observed weather; it has not been locally validated for Hyderabad and must not be described as a validated future forecast.
