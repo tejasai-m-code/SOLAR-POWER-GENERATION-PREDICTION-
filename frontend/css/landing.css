@@ -1,0 +1,17 @@
+/* Landing-page-only additions for the two-page architecture. */
+.workspace-invite{padding:116px 0 120px;background:linear-gradient(112deg,#f4f9f5 0%,#e8f5fb 58%,#f7f8f4 100%);border-top:1px solid #e0e9e5;border-bottom:1px solid #e0e9e5}
+.workspace-invite-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:9%;align-items:center}
+.workspace-invite-copy h2{font-size:clamp(40px,4.2vw,64px);line-height:1.12;letter-spacing:-.055em;font-weight:550;margin:20px 0}
+.workspace-invite-copy>p:last-child{max-width:580px;color:#64777b;font-size:16px;line-height:1.8;margin:0}
+.workspace-invite-action{display:flex;flex-direction:column;align-items:flex-start;gap:18px;padding:35px;border:1px solid #d6e5e1;border-radius:14px;background:#ffffffb8;box-shadow:0 18px 50px #24433a0b}
+.workspace-invite-status{display:inline-flex;align-items:center;gap:9px;font:700 10px "IBM Plex Mono",Consolas,monospace;letter-spacing:.12em;color:#67837c}
+.workspace-invite-status i{display:block;width:7px;height:7px;border-radius:50%;background:#e0ad4d;box-shadow:0 0 0 4px #e0ad4d25}
+.workspace-invite-action small{max-width:390px;color:#82928d;font-size:11px;line-height:1.6}
+.footer-prediction-link{display:inline-flex!important;align-items:center;justify-content:center;gap:16px;margin-top:7px;padding:10px 13px;border:1px solid #2d4247;border-radius:6px;background:#2d4247;color:#fff!important;font:700 10px "IBM Plex Mono",Consolas,monospace!important;letter-spacing:.12em;transition:transform .2s,background .2s}
+.footer-prediction-link:hover{background:#41616a;color:#fff!important;transform:translateY(-2px)}
+.footer-prediction-link span{font:inherit}
+@media(max-width:800px){
+  .workspace-invite{padding:84px 0}
+  .workspace-invite-inner{grid-template-columns:1fr;gap:32px}
+  .workspace-invite-action{padding:26px}
+}
