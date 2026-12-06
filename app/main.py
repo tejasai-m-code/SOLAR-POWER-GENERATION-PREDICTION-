@@ -67,6 +67,8 @@ async def lifespan(app: FastAPI):
     rooftop_features = rooftop_model.feature_names
     if rooftop_features and rooftop_features != ROOFTOP_FEATURES:
         raise RuntimeError("Saved rooftop model feature names must match the 11-feature API schema.")
+    if rooftop_model.num_features() != len(ROOFTOP_FEATURES):
+        raise RuntimeError("Saved rooftop model must contain exactly 11 input features.")
     app.state.rooftop_model = rooftop_model
     yield
 
@@ -125,7 +127,11 @@ def rooftop_predict(payload: RooftopPredictionInput, request: Request):
         raise HTTPException(status_code=503, detail="Rooftop model is not loaded.")
     values = payload.model_dump()
     row = np.array([[values[name] for name in ROOFTOP_FEATURES]], dtype=np.float32)
-    prediction = max(0.0, float(model.predict(DMatrix(row, feature_names=ROOFTOP_FEATURES, nthread=1))[0]))
+    if model.feature_names:
+        data = DMatrix(row, feature_names=ROOFTOP_FEATURES, nthread=1)
+    else:
+        data = DMatrix(row, nthread=1)
+    prediction = max(0.0, float(model.predict(data)[0]))
     return {
         "predicted_energy_kwh": prediction,
         "unit": "kWh per hour",
