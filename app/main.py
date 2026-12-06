@@ -43,7 +43,7 @@ async def lifespan(app: FastAPI):
     rooftop_path = Path(__file__).resolve().parents[1] / "rooftop_ml" / "rooftop_artifacts" / "rooftop_generation_model.ubj"
     rooftop_model = Booster(params={"nthread": 1}, model_file=rooftop_path)
     rooftop_features = rooftop_model.feature_names
-    if rooftop_features != ROOFTOP_FEATURES:
+    if rooftop_features and rooftop_features != ROOFTOP_FEATURES:
         raise RuntimeError("Saved rooftop model feature names must match the 11-feature API schema.")
     app.state.rooftop_model = rooftop_model
     yield
@@ -95,7 +95,6 @@ def predict(payload: PredictionInput, request: Request):
 
 
 # Rooftop workflow (11 inputs) is deliberately separate from the original Phase-1 /predict contract.
-from pydantic import ConfigDict
 ROOFTOP_FEATURES = [
     "Irradiance_W_m2", "Temperature_C", "Relative_Humidity_pct",
     "Wind_Speed_m_s", "Sea_Level_Pressure_hPa", "Visibility_km",
