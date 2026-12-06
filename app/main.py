@@ -30,6 +30,28 @@ class PredictionOutput(BaseModel):
     predicted_generation: float = Field(description="Estimated generation in unverified dataset units")
 
 
+# Rooftop workflow (11 inputs) is deliberately separate from the original Phase-1 /predict contract.
+ROOFTOP_FEATURES = [
+    "Irradiance_W_m2", "Temperature_C", "Relative_Humidity_pct",
+    "Wind_Speed_m_s", "Sea_Level_Pressure_hPa", "Visibility_km",
+    "Rainfall_mm", "Hour", "Month", "DayOfYear", "Rated_Capacity_kW",
+]
+
+class RooftopPredictionInput(BaseModel):
+    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
+    Irradiance_W_m2: float = Field(ge=0)
+    Temperature_C: float
+    Relative_Humidity_pct: float = Field(ge=0, le=100)
+    Wind_Speed_m_s: float = Field(ge=0)
+    Sea_Level_Pressure_hPa: float = Field(gt=0)
+    Visibility_km: float = Field(ge=0)
+    Rainfall_mm: float = Field(ge=0)
+    Hour: int = Field(ge=0, le=23)
+    Month: int = Field(ge=1, le=12)
+    DayOfYear: int = Field(ge=1, le=366)
+    Rated_Capacity_kW: float = Field(gt=0)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     model = Booster(params={"nthread": 1}, model_file=ARTIFACT_DIR / "solar_generation_model.ubj")
@@ -92,28 +114,6 @@ def predict(payload: PredictionInput, request: Request):
     data = DMatrix(row, feature_names=features, nthread=1)
     prediction = request.app.state.model.predict(data)[0]
     return PredictionOutput(predicted_generation=float(prediction))
-
-
-# Rooftop workflow (11 inputs) is deliberately separate from the original Phase-1 /predict contract.
-ROOFTOP_FEATURES = [
-    "Irradiance_W_m2", "Temperature_C", "Relative_Humidity_pct",
-    "Wind_Speed_m_s", "Sea_Level_Pressure_hPa", "Visibility_km",
-    "Rainfall_mm", "Hour", "Month", "DayOfYear", "Rated_Capacity_kW",
-]
-
-class RooftopPredictionInput(BaseModel):
-    model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
-    Irradiance_W_m2: float = Field(ge=0)
-    Temperature_C: float
-    Relative_Humidity_pct: float = Field(ge=0, le=100)
-    Wind_Speed_m_s: float = Field(ge=0)
-    Sea_Level_Pressure_hPa: float = Field(gt=0)
-    Visibility_km: float = Field(ge=0)
-    Rainfall_mm: float = Field(ge=0)
-    Hour: int = Field(ge=0, le=23)
-    Month: int = Field(ge=1, le=12)
-    DayOfYear: int = Field(ge=1, le=366)
-    Rated_Capacity_kW: float = Field(gt=0)
 
 
 @app.post("/api/rooftop/predict")
