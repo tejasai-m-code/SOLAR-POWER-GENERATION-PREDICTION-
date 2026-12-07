@@ -1,4 +1,0 @@
-numpy==2.5.5
-xgboost-cpu==3.4.1
-fastapi==0.165.0
-pydantic==2.14.4

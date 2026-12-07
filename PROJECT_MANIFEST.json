@@ -1,0 +1,383 @@
+{
+  "project": "SolaRizz Complete Local Project",
+  "generated": "2026-12-06",
+  "source_frontend": "SOLARIZZ_Dashboard_Calendar_Fixed",
+  "github_backend_commit": "a30618524b372e049561479fb29c416a7cbf3bfe",
+  "file_count": 74,
+  "required_model_binaries_in_zip": false,
+  "model_download_script": "scripts/download_github_assets.ps1",
+  "tidb_connected": false,
+  "vercel_deployed": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size_bytes": 291,
+      "sha256": "12fedd4546a50c695ec6429c67172081cc37bd03e34f1d632134c6ae5e983129"
+    },
+    {
+      "path": ".python-version",
+      "size_bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    {
+      "path": "AI_TIDB_INTEGRATION_BRIEF.md",
+      "size_bytes": 4991,
+      "sha256": "508d422da8f3acddfd4ba3a32c6fa12fda948c246647bf4d9d7fac5a4d30e7f6"
+    },
+    {
+      "path": "MANIFEST.json",
+      "size_bytes": 10397,
+      "sha256": "cc57f573bf9b9020c053d9f00da5b75b2a412f0e68dcb91ea4ecaa92187a6475"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3961,
+      "sha256": "97df0466848af03f770e7f6c2bdd01b07f203d69983f74786b7dbac3a75fb8fb"
+    },
+    {
+      "path": "README_FIRST.md",
+      "size_bytes": 3384,
+      "sha256": "3f619535f6c07d9fb712d8cf91722298e9873082229221f45e71760880e01dd3"
+    },
+    {
+      "path": "backend/.env.example",
+      "size_bytes": 403,
+      "sha256": "dbb813b2574bb418463cafade8f5f5c73a84c94b12953d59d4034a69bc2d5683"
+    },
+    {
+      "path": "backend/MODEL_BINARIES_NOT_INCLUDED.md",
+      "size_bytes": 1728,
+      "sha256": "0d6f6da9a46bc884d3fd177a9f1eee118ad192b71da35bc39fdbf50ab8f75c3d"
+    },
+    {
+      "path": "backend/TIDB_SCHEMA_REQUIRED.md",
+      "size_bytes": 631,
+      "sha256": "71fb6fddcd6c0d014630ed421a009cd285b9cba6321dc163646b30925ab69255"
+    },
+    {
+      "path": "backend/app/main.py",
+      "size_bytes": 6804,
+      "sha256": "4f9f6677f94c8d267a5c973d6f48a4c49103061af1ac4fba9df50b4439e52988"
+    },
+    {
+      "path": "backend/certs/CA_CERT_NOT_PROVIDED.md",
+      "size_bytes": 503,
+      "sha256": "7a7f7d54d77d0e51c38ce6a941f0e184252d4331c6997b7a0ae2e6d61894ff2a"
+    },
+    {
+      "path": "backend/certs/README.md",
+      "size_bytes": 321,
+      "sha256": "ef44ec2a87bc9707653eaff1035706d533ef1fff0d2c71788661b3e7b040b63a"
+    },
+    {
+      "path": "backend/phase1_artifacts/phase1_feature_names.json",
+      "size_bytes": 103,
+      "sha256": "a64fa5f08b995f4c5220926d3ec3665615bcd1f8faea0e29d01a3b73aea36c08"
+    },
+    {
+      "path": "backend/postman/SolaRizz_Local_API.postman_collection.json",
+      "size_bytes": 1905,
+      "sha256": "f915d38d136c1bdf264000f992f009c83ed24ccdc2ccedde13f97f4c78f5d39d"
+    },
+    {
+      "path": "backend/reference_only/README_DO_NOT_RUN_SQLITE.md",
+      "size_bytes": 909,
+      "sha256": "738c1c062552754eefe50753678680da2a30c8738c6ec46caa48690d5a581f98"
+    },
+    {
+      "path": "backend/reference_only/legacy_sqlite_api_reference.py",
+      "size_bytes": 15931,
+      "sha256": "305a4beff07251ce358a238df59719e62bed6ae03e670abd04121ab127b13d95"
+    },
+    {
+      "path": "backend/requirements-github.txt",
+      "size_bytes": 80,
+      "sha256": "bb4539ec62f49c1ff32d4b8358ddfaf614cb1bf3685b4632f6a40d0604bc9c49"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "size_bytes": 106,
+      "sha256": "362cc73b8d4b995da7479e6d5043c677e33e7a86fb44b9115ecdbca7f6485911"
+    },
+    {
+      "path": "backend/rooftop_ml/rooftop_artifacts/rooftop_feature_names.json",
+      "size_bytes": 213,
+      "sha256": "fe13c8606176aca5c30d38b57663f74f87c609ba02f92fee6f53fcb00cee8667"
+    },
+    {
+      "path": "backend/rooftop_ml/rooftop_artifacts/rooftop_model_metadata.json",
+      "size_bytes": 1135,
+      "sha256": "fb6157900d6c7a36833a5f38fa121b0e97285070669125a3cd466445ef9cf520"
+    },
+    {
+      "path": "backend/tests/test_api.py",
+      "size_bytes": 4189,
+      "sha256": "2d31344e0ce6e7b50ccf9bc3152edc4aa5fd4a0c9fd7c56ffdc2976d7db69a90"
+    },
+    {
+      "path": "data/README.md",
+      "size_bytes": 552,
+      "sha256": "a4480a8041cee1cec54abe8d4400abff635760c2aaebede4716490a58979da17"
+    },
+    {
+      "path": "data/source_archives/Plant_Generation_and_Weather_Source_Data.zip",
+      "size_bytes": 1988756,
+      "sha256": "fecbfdd22aca74bd5e89c56e7ef5de4a06a02e00bc5125e6fd64ff3855690c32"
+    },
+    {
+      "path": "data/source_archives/Processed_Research_Datasets.zip",
+      "size_bytes": 1338791,
+      "sha256": "4ab380dff4903651e0d2f2a3ecd38529e15f04139e6549620029d1365c1d5d99"
+    },
+    {
+      "path": "docs/API_INVENTORY.md",
+      "size_bytes": 2462,
+      "sha256": "e35b3b2f4fb656d60b515ea811b59a966ecb8e2ccdbf0b48782d6a43c78a854c"
+    },
+    {
+      "path": "docs/DASHBOARD_CALENDAR_FIX_REPORT.md",
+      "size_bytes": 4242,
+      "sha256": "96eda05d62ba5d881198b3a9fa643d50cde52ef3ee1149d0396bad67b798e5d6"
+    },
+    {
+      "path": "docs/IMPLEMENTATION_STATUS.md",
+      "size_bytes": 2144,
+      "sha256": "41ff5d3dc7c735f64093776d42dc9537449e720c9f526d9a768a5b96e395ee7d"
+    },
+    {
+      "path": "docs/PROJECT_CONTEXT.md",
+      "size_bytes": 32480,
+      "sha256": "1be0a4583538b779f30ba09817a2893b3c2d11242034ad51c5eccb1f243802c3"
+    },
+    {
+      "path": "docs/REPO_SOURCE_INDEX.md",
+      "size_bytes": 1064,
+      "sha256": "fef8901ef9dcd052ff077da7698759986bd89efefd1f53664202ffb263c86bba"
+    },
+    {
+      "path": "docs/calendar-reference.png",
+      "size_bytes": 740566,
+      "sha256": "ba9083ab005297a641d25b6570cc3a69fc446208d2c5e47df8efea7a74f6096f"
+    },
+    {
+      "path": "docs/forecast-calendar/BUILDER_PROMPT.md",
+      "size_bytes": 3147,
+      "sha256": "c233f5efea681d81358eae7b49e2ebadfedb84b88a0599fb1603d211b0bf7d52"
+    },
+    {
+      "path": "docs/project-context/Original_Project_Prompt.txt",
+      "size_bytes": 2409,
+      "sha256": "3109f2e451f3b63f9d200efc30c79047d70c39d21757a6fae81eeda38765f055"
+    },
+    {
+      "path": "docs/project-context/PROJECT_CONTEXT.md",
+      "size_bytes": 32480,
+      "sha256": "1be0a4583538b779f30ba09817a2893b3c2d11242034ad51c5eccb1f243802c3"
+    },
+    {
+      "path": "docs/project-context/PVAnalytics.pdf",
+      "size_bytes": 1589580,
+      "sha256": "57b565e3cda6fbd1e38af4c3e9caea34297020fa436d7389d39d64a7aab855ea"
+    },
+    {
+      "path": "docs/project-context/Project_Details.pdf",
+      "size_bytes": 59089,
+      "sha256": "a5b288db69f2d877c1dc549361368462b13aa21ff0584f6380a54a3cb22182b8"
+    },
+    {
+      "path": "docs/project-context/Research_API_and_Paper_Notes.txt",
+      "size_bytes": 1120,
+      "sha256": "0e765a1bca81fb308429fe6fbc9e719f3c129c52e09de2a4a934f822e123b25c"
+    },
+    {
+      "path": "docs/requirements/Solar_Analytics_Stakeholder_Requirements_All_Six.docx",
+      "size_bytes": 10060,
+      "sha256": "6ed3db2a358fb0a21fc11770d4fca52e5305949531a10032c6c6f6006f1d745e"
+    },
+    {
+      "path": "docs/source_references/Forecast_Calendar_Original_Source.zip",
+      "size_bytes": 11654,
+      "sha256": "4029fff380ba236467b05034c43bcf5f1224c940bb5a348a83dc3c01dc02ab83"
+    },
+    {
+      "path": "docs/source_references/Pixel_Fan_Gallery_Implementation_Spec.md",
+      "size_bytes": 47614,
+      "sha256": "2a6629abefa36e7cdb59f9d27799f73e0464483c6f3e2a29ba5a42cd14a3f31c"
+    },
+    {
+      "path": "frontend/README.md",
+      "size_bytes": 10684,
+      "sha256": "998fc4815847702eea72d1f85148fd2caa561e9b2f80743542eb75f7e0cdd648"
+    },
+    {
+      "path": "frontend/assets/fonts/DM-Sans-LICENSE.txt",
+      "size_bytes": 4482,
+      "sha256": "72d8278fffbdae01b669a161ca4a4709d16e80cf681841b0e9ee574e7dc9752f"
+    },
+    {
+      "path": "frontend/assets/fonts/DM-Sans-Regular.ttf",
+      "size_bytes": 56344,
+      "sha256": "20ccb90498d8ca511bb0be31a74eccd5f29fbe1161852ef72781b703929e98ec"
+    },
+    {
+      "path": "frontend/assets/fonts/DepartureMono-LICENSE.txt",
+      "size_bytes": 4357,
+      "sha256": "b65e42750f3cb65437a97f4dfd781c58f199259949db2341012be60e32500e83"
+    },
+    {
+      "path": "frontend/assets/fonts/DepartureMono-Regular.woff2",
+      "size_bytes": 22496,
+      "sha256": "5b4fed1daa90708aa9c6ee1190abca9dc22164a1c1def0020386e46b61038cfb"
+    },
+    {
+      "path": "frontend/assets/fonts/IBM-Plex-Mono-LICENSE.txt",
+      "size_bytes": 4456,
+      "sha256": "0fc74640fdcd67c036e1fced58d7e4478897a333cd92b981115a3e324337577f"
+    },
+    {
+      "path": "frontend/assets/fonts/IBM-Plex-Mono-Regular.ttf",
+      "size_bytes": 133500,
+      "sha256": "04d49f898dcf5fe097490c7f7bb9c95e876e8b26a394fa10d13773fc6576d17e"
+    },
+    {
+      "path": "frontend/assets/footer/solarizz-footer-refined.png",
+      "size_bytes": 73776,
+      "sha256": "82604908dc2b70716207329378190a35225d90c0e9df5048427bacbaf495fd26"
+    },
+    {
+      "path": "frontend/assets/footer/solarizz-footer-refined.webp",
+      "size_bytes": 22290,
+      "sha256": "d42d8a7f67edd359ececce39d49a9a304c96ad5447ecbd21e782340001614519"
+    },
+    {
+      "path": "frontend/assets/hero/solarizz-hero-final.mp4",
+      "size_bytes": 629152,
+      "sha256": "374de81bf3119ed740d13d8dc3cf5770843aa6b8a822ce3b3b68ddce46988f1f"
+    },
+    {
+      "path": "frontend/assets/hero/solarizz-hero-pixel-mask.png",
+      "size_bytes": 10060,
+      "sha256": "48828602e014b81fe4cc5783c90158c6d966c5b7a6bb568bb859e79f1c0351a0"
+    },
+    {
+      "path": "frontend/assets/hero/solarizz-hero-poster.webp",
+      "size_bytes": 293076,
+      "sha256": "be202f01b690e621c95cd8f23294eec7c47cc1feda9c954493683f483fb6a570"
+    },
+    {
+      "path": "frontend/assets/hero/solarizz-hero-transparent.png",
+      "size_bytes": 1836800,
+      "sha256": "ec65251b692243b7f29f1cab1f516b18fb7253a157131b1b64eddd5d67fcd7bf"
+    },
+    {
+      "path": "frontend/css/dashboard.css",
+      "size_bytes": 8163,
+      "sha256": "f2086d6e0dce13e65f100f830c95018f68a784d03d623e92e1b38032012cdfc3"
+    },
+    {
+      "path": "frontend/css/fan-gallery.css",
+      "size_bytes": 6475,
+      "sha256": "f855b7b2656a6fbcf5904b37f526d6d4fcb074afcacab4f5521e023571494011"
+    },
+    {
+      "path": "frontend/css/forecast-calendar.css",
+      "size_bytes": 16648,
+      "sha256": "31aacac7d45998edaf26330204ac36f44fab68da8bb12902022877985abbcc52"
+    },
+    {
+      "path": "frontend/css/integration.css",
+      "size_bytes": 415,
+      "sha256": "2ead623eea291670d13c82a49ef29184f73ffe6a10572469a7dd802ee66c9b85"
+    },
+    {
+      "path": "frontend/css/landing.css",
+      "size_bytes": 1806,
+      "sha256": "666c174509a26b485d0ee377d491f2197409078b4a0ee2923f166c89eb389a90"
+    },
+    {
+      "path": "frontend/css/refinement.css",
+      "size_bytes": 7190,
+      "sha256": "7e38f929bfec43f08697a2768194c59662980a433df528978b6e4efdcede660a"
+    },
+    {
+      "path": "frontend/css/responsive.css",
+      "size_bytes": 4537,
+      "sha256": "d8832b352ff33f2505dea00136c78c2b39193c27bead93810b6b372b40f0d04e"
+    },
+    {
+      "path": "frontend/css/scrollbar.css",
+      "size_bytes": 2827,
+      "sha256": "d31602d8803d952e1145ea93549f14f7137f0cfdf8ce867ffc62645d85a4b573"
+    },
+    {
+      "path": "frontend/css/style.css",
+      "size_bytes": 16217,
+      "sha256": "f16102acb39a9ed5ae1edcc58e4efa1b3a7e469d2e7fd1254e7323f64de0346e"
+    },
+    {
+      "path": "frontend/dashboard.html",
+      "size_bytes": 19359,
+      "sha256": "2b114597ef969279594c65e737d457d0c26ffef10bf48735fe215bea83e91e9b"
+    },
+    {
+      "path": "frontend/index.html",
+      "size_bytes": 12413,
+      "sha256": "c032adfa66f9fadbf00a07d07d3d5b34dd1304e9f9dde94123809b9f613c98d9"
+    },
+    {
+      "path": "frontend/js/animations.js",
+      "size_bytes": 1007,
+      "sha256": "19f3fc35c4d25d63e00879261cbe56dc06a3b2b894afac676b7b0119135f64ff"
+    },
+    {
+      "path": "frontend/js/dashboard.js",
+      "size_bytes": 4574,
+      "sha256": "8978d76bf277a666edcc146042376a00bf08e3c3eb1aea8cb7e202654273984f"
+    },
+    {
+      "path": "frontend/js/fan-gallery.js",
+      "size_bytes": 25482,
+      "sha256": "a0ac54a3ceb6a75ab47e7fd60f97ba77e60bb83edd540f8705b7ec33ad2daa47"
+    },
+    {
+      "path": "frontend/js/forecast-calendar.js",
+      "size_bytes": 20037,
+      "sha256": "8e99d6b3a81fd54ac8f736c27b33d716503117c529e5cbc5d175271fd9088c41"
+    },
+    {
+      "path": "frontend/js/integration.js",
+      "size_bytes": 5766,
+      "sha256": "1ad3bacf3781e5d8fed218ede45079aeb4709b99d4a8a5d98d1035891c04ce94"
+    },
+    {
+      "path": "frontend/js/main.js",
+      "size_bytes": 2068,
+      "sha256": "89df69682264ac3cc9e032763a5282f6d5c2c1dd598f174909c24c6a74d8d700"
+    },
+    {
+      "path": "frontend/js/scrollbar.js",
+      "size_bytes": 6774,
+      "sha256": "7fbc5888c1cdaaee9c034786ca0678b7a7abf1727b2dc7a201724973f66979b1"
+    },
+    {
+      "path": "frontend/scroll-demo.html",
+      "size_bytes": 2288,
+      "sha256": "11a9bbc962e4bda4dcec6f70ff23e5f08d6d44a7826405b24641aa8e0f6ff159"
+    },
+    {
+      "path": "scripts/download_github_assets.ps1",
+      "size_bytes": 1876,
+      "sha256": "206114bcf233178c7304309f7a193afbdb7d2d233e60c33eb2327ab427485a00"
+    },
+    {
+      "path": "start-backend.ps1",
+      "size_bytes": 150,
+      "sha256": "d4377a39cb6cf89cf6f0f2bd595c2daea097ed9ca579514915bd57570c9ba066"
+    },
+    {
+      "path": "start-frontend.ps1",
+      "size_bytes": 109,
+      "sha256": "87ec6b560c64b21070d3adeb0b3a3d5e36655bd24cf3932c1aade30baf04dfdb"
+    }
+  ]
+}

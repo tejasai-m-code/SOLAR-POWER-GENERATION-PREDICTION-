@@ -1,0 +1,24 @@
+# Local secrets and certificates
+.env
+.env.*
+!.env.example
+backend/certs/ca.pem
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases and generated outputs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

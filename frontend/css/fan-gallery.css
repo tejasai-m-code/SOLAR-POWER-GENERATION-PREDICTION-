@@ -1,0 +1,309 @@
+/*
+ * Pixelated Fan Gallery — adapted from the supplied fan-gallery.css.
+ * The fanned card group is tuned to occupy roughly 75% of the homepage
+ * content width on desktop and scales down on smaller screens.
+ */
+.fan-gallery {
+  --px: 3px;
+  --card-bg: #ffffff;
+  --card-border: #d8d8d2;
+  --card-border-active: #b8b8b0;
+  --card-shadow: rgba(24, 24, 22, 0.14);
+  --card-shadow-active: rgba(24, 24, 22, 0.22);
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+  overflow: hidden;
+  overflow: clip;
+  padding: 18px 0 24px;
+  color: inherit;
+}
+
+.fan-gallery-stage {
+  position: relative;
+  width: 100%;
+  min-height: 140px;
+  height: 340px;
+  isolation: isolate;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  caret-color: transparent;
+}
+
+/* Outer button/anchor wrapper carries transforms and the stepped drop shadow. */
+.fan-gallery-card {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  width: 196px;
+  aspect-ratio: 0.78;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform-origin: 50% 50%;
+  filter: drop-shadow(var(--px) var(--px) 0 var(--card-shadow));
+  transition: filter 0.2s ease;
+}
+
+.fan-gallery-card[aria-current="true"],
+.fan-gallery-card:hover {
+  filter: drop-shadow(calc(var(--px) * 1.5) calc(var(--px) * 1.5) 0 var(--card-shadow-active));
+}
+
+/* Two-step pixel silhouette: restrained square notches, never an octagon. */
+.fan-card-shell {
+  width: 100%;
+  height: 100%;
+  padding: var(--px);
+  box-sizing: border-box;
+  background: var(--card-border);
+  transition: background-color 0.2s ease;
+  clip-path: polygon(
+    calc(var(--px) * 2) 0%,
+    calc(100% - var(--px) * 2) 0%,
+    calc(100% - var(--px) * 2) var(--px),
+    calc(100% - var(--px)) var(--px),
+    calc(100% - var(--px)) calc(var(--px) * 2),
+    100% calc(var(--px) * 2),
+    100% calc(100% - var(--px) * 2),
+    calc(100% - var(--px)) calc(100% - var(--px) * 2),
+    calc(100% - var(--px)) calc(100% - var(--px)),
+    calc(100% - var(--px) * 2) calc(100% - var(--px)),
+    calc(100% - var(--px) * 2) 100%,
+    calc(var(--px) * 2) 100%,
+    calc(var(--px) * 2) calc(100% - var(--px)),
+    var(--px) calc(100% - var(--px)),
+    var(--px) calc(100% - var(--px) * 2),
+    0% calc(100% - var(--px) * 2),
+    0% calc(var(--px) * 2),
+    var(--px) calc(var(--px) * 2),
+    var(--px) var(--px),
+    calc(var(--px) * 2) var(--px)
+  );
+}
+
+.fan-gallery-card[aria-current="true"] .fan-card-shell,
+.fan-gallery-card:hover .fan-card-shell {
+  background: var(--card-border-active);
+}
+
+.fan-card-surface {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background: var(--card-bg);
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 9px;
+  clip-path: polygon(
+    var(--px) 0%,
+    calc(100% - var(--px)) 0%,
+    calc(100% - var(--px)) var(--px),
+    100% var(--px),
+    100% calc(100% - var(--px)),
+    calc(100% - var(--px)) calc(100% - var(--px)),
+    calc(100% - var(--px)) 100%,
+    var(--px) 100%,
+    var(--px) calc(100% - var(--px)),
+    0% calc(100% - var(--px)),
+    0% var(--px),
+    var(--px) var(--px)
+  );
+}
+
+.fan-card-media {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf2f4;
+  image-rendering: pixelated;
+  clip-path: polygon(
+    var(--px) 0%,
+    calc(100% - var(--px)) 0%,
+    calc(100% - var(--px)) var(--px),
+    100% var(--px),
+    100% calc(100% - var(--px)),
+    calc(100% - var(--px)) calc(100% - var(--px)),
+    calc(100% - var(--px)) 100%,
+    var(--px) 100%,
+    var(--px) calc(100% - var(--px)),
+    0% calc(100% - var(--px)),
+    0% var(--px),
+    var(--px) var(--px)
+  );
+}
+
+.fan-card-media.has-meta {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.fan-card-media.is-full {
+  height: 100%;
+}
+
+.fan-card-media img,
+.fan-card-media svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  image-rendering: pixelated;
+}
+
+.fan-card-media img {
+  object-fit: cover;
+}
+
+.fan-card-media svg {
+  object-fit: contain;
+  padding: 10px;
+}
+
+/* Card heading and optional supporting line. */
+.fan-card-meta {
+  flex: 0 0 auto;
+  min-height: 57px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2px 4px 4px;
+  gap: 4px;
+}
+
+.fan-card-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: #1f1f1d;
+}
+
+.fan-card-stat {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 450;
+  line-height: 1.25;
+  color: #666660;
+}
+
+.fan-card-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #4f4f4a;
+  background: #f1f1ed;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+/* Overflow is opened horizontally while a selected card is being parted. */
+.fan-gallery.is-active {
+  position: relative;
+  z-index: 1;
+  overflow-x: visible;
+  overflow-y: clip;
+}
+
+.fan-gallery.is-animating {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+
+.fan-gallery-stage.is-moving .fan-gallery-card {
+  will-change: transform;
+}
+
+.fan-gallery-card:focus-visible {
+  outline: 2px solid #1f1f1d;
+  outline-offset: 3px;
+}
+
+.fan-gallery:not([data-ready]) .fan-gallery-stage {
+  visibility: hidden;
+}
+
+@media (max-width: 1080px) {
+  .fan-gallery {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .fan-gallery {
+    width: 100%;
+    padding: 14px 0 18px;
+  }
+
+  .fan-gallery-stage {
+    min-height: 0;
+  }
+
+  .fan-card-surface {
+    padding: 8px;
+    gap: 7px;
+  }
+
+  .fan-card-meta {
+    min-height: 52px;
+  }
+
+  .fan-card-title {
+    font-size: 0.82rem;
+  }
+
+  .fan-card-stat,
+  .fan-card-badge {
+    font-size: 0.68rem;
+  }
+
+  .fan-card-media svg {
+    padding: 7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fan-gallery-card,
+  .fan-card-shell {
+    transition: none !important;
+  }
+}
+
+/* Keep the fan close to the existing "When sunshine meets intelligence" copy. */
+#explore .intro-heading {
+  margin-bottom: 0;
+}

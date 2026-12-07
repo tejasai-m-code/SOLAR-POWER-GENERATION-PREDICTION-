@@ -1,0 +1,16 @@
+Weather and solar data APIs (for your idea):
+
+Open-Meteo: free, no key, and has historical and forecast data including irradiance and cloud cover. Easiest for a one-week project.
+NASA POWER: free, global, good for historical data.
+ERA5 (Copernicus): reanalysis for historical work.
+PVGIS (EU JRC) and NSRDB (NREL)
+Papers to start with
+
+Verify titles and details on Google Scholar, since I’m going from memory:
+
+Antonanzas et al. (2016), Review of photovoltaic power forecasting, Solar Energy
+Yang et al. (2018), History and trends in solar irradiance and PV power forecasting, Solar Energy (Dazhi Yang has many other useful papers on forecast verification)
+Voyant et al. (2017), Machine learning methods for solar radiation forecasting: A review, Renewable Energy
+Sobri et al. (2018), Solar photovoltaic generation forecasting methods: A review, Energy Conversion and Management
+Mellit, Tina, Kalogirou (2018), Fault detection and diagnosis methods for photovoltaic systems: a review, Renewable and Sustainable Energy Reviews
+Jordan & Kurtz (2013), Photovoltaic degradation rates: an analytical review

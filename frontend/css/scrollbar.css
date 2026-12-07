@@ -1,1 +1,97 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#4b5260;font-family:Arial,sans-serif}.scroll-bg{position:fixed;inset:0;background:linear-gradient(#faf9f5,#f6f5f1 48%,#efeeeb);z-index:-2}.scroll-bg::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,#4c47411f 1px,transparent 1px),linear-gradient(to bottom,#4c47411f 1px,transparent 1px);background-size:24px 24px;mask-image:linear-gradient(transparent,#000a 48%,#000a 82%,#0006)}.scroll-indicator{position:fixed;inset:0;pointer-events:none;z-index:3;--sun-y:50vh;--scale:.45}.sun-track{position:absolute;inset:0}.sun-dot{position:absolute;left:50%;width:calc(13px * var(--scale));height:calc(13px * var(--scale));border-radius:50%;transform:translate(-50%,-50%);background:#4b5260}.sun-glow,.sun-sprite{position:absolute;top:0;left:50%;transform:translate3d(-50%,var(--sun-y),0) translateY(-50%)}.sun-glow{width:calc(450px * var(--scale));height:calc(450px * var(--scale));background:radial-gradient(circle,#ffb83073,#ffb93052 32%,#ffc15229 49%,#ffc69113 68%,transparent);border-radius:50%;z-index:1}.sun-sprite{width:calc(228px * var(--scale));height:calc(228px * var(--scale));color:#fdb827;z-index:3}.sun-sprite svg{display:block;width:100%;height:100%;shape-rendering:crispEdges}.scroll-label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.demo-content{position:relative;z-index:2;pointer-events:none}.demo-content section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:8vw;max-width:45%;gap:12px}.demo-content section:nth-child(2){margin-left:auto;text-align:right}.demo-content h1,.demo-content h2{font-size:clamp(25px,4vw,60px);line-height:1.1;margin:0}.demo-content a{color:#1687c7;pointer-events:auto}.demo-content p{max-width:380px}@media(max-width:700px){.demo-content section{max-width:42%;padding:5vw}.demo-content h1,.demo-content h2{font-size:26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* SolaRizz V5: compact, glass-like, right-edge interactive pixel-sun scrollbar. */
+.scroll-indicator {
+  --sun-y: 50vh;
+  --track-x: 50%;
+  --sun-size: 38px;
+  --dot-size: 3px;
+  --glow-size: 80px;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 12px;
+  width: 46px;
+  z-index: 90;
+  visibility: visible; /* Do not rely on JavaScript to reveal the widget. */
+  pointer-events: none;
+  user-select: none;
+  isolation: isolate;
+}
+.scroll-indicator.is-hidden { visibility: hidden; }
+/* Frosted backing: translucent rather than a solid distracting panel. */
+.scroll-indicator::before {
+  content: "";
+  position: absolute;
+  top: 7%;
+  bottom: 7%;
+  left: 50%;
+  width: 19px;
+  transform: translateX(-50%);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  background: rgba(247,250,250,.15);
+  -webkit-backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
+  box-shadow: 0 1px 12px rgba(25,60,70,.05);
+  pointer-events: none;
+}
+.sun-track { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.sun-dot {
+  position: absolute;
+  left: var(--track-x);
+  width: var(--dot-size);
+  height: var(--dot-size);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(75,82,96,.38);
+  pointer-events: none;
+}
+.sun-glow, .sun-sprite {
+  position: absolute;
+  top: 0;
+  left: var(--track-x);
+  transform: translate3d(-50%, var(--sun-y), 0) translateY(-50%);
+}
+.sun-glow {
+  width: var(--glow-size);
+  height: var(--glow-size);
+  z-index: 2;
+  border-radius: 50%;
+  background: radial-gradient(circle,rgba(255,191,70,.24) 0%,rgba(255,195,95,.13) 38%,transparent 74%);
+  pointer-events: none;
+}
+.sun-sprite {
+  width: var(--sun-size);
+  height: var(--sun-size);
+  z-index: 6;
+  color: rgba(253,184,39,.84);
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: none;
+  outline: none;
+  display: grid;
+  place-items: center;
+  filter: drop-shadow(0 1px 2px rgba(110,83,15,.18));
+}
+.sun-sprite svg { display: block; width: 100%; height: 100%; shape-rendering: crispEdges; image-rendering: pixelated; pointer-events: none; }
+.sun-sprite:hover { color: #fdb827; }
+.sun-sprite:focus-visible { outline: 2px solid #1d97e8; outline-offset: 3px; border-radius: 4px; }
+.scroll-indicator.is-dragging .sun-sprite { cursor: grabbing; color: #fdb827; }
+.sun-track-hit {
+  position: absolute;
+  top: 8%;
+  bottom: 8%;
+  left: 2px;
+  right: 2px;
+  z-index: 4;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+}
+/* Keep the native scrollbar operational. */
+@media (max-width: 700px) {
+  .scroll-indicator { right: 4px; width: 38px; --sun-size: 32px; --dot-size: 2.5px; --glow-size: 62px; }
+  .scroll-indicator::before { width: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sun-sprite, .sun-glow, .sun-dot { transition: none !important; animation: none !important; }
+}

@@ -1,0 +1,61 @@
+SOLARIZZ — TWO-ZIP FRONTEND + TIDB BACKEND INTEGRATION TASK
+
+You are receiving TWO separate ZIP archives:
+1. SOLARIZZ_TiDB_Backend_Integration_Handoff.zip — backend/TiDB/FastAPI integration handoff, model schema/metadata, the converted rooftop XGBoost model, current project context and known limitations.
+2. [FRIEND'S FRONTEND ZIP] — the latest frontend/UI/UX implementation. Treat this as the visual and frontend source of truth unless inspection proves a file is older or incomplete.
+
+GOAL
+Produce ONE complete, runnable SolaRizz project by integrating the frontend ZIP with the FastAPI/TiDB backend ZIP. Do not merely combine folders. Inspect, map, implement, and test every frontend workflow against the backend. Preserve the existing visual design and assets. Do not claim a feature works merely because a UI panel or API route exists.
+
+MANDATORY FIRST STEPS
+1. Extract both ZIPs into separate temporary directories and inventory every file.
+2. Read README_FIRST.md, AI_TIDB_INTEGRATION_BRIEF.md, docs/API_INVENTORY.md, docs/IMPLEMENTATION_STATUS.md, backend/TIDB_SETUP_GUIDE.md, backend/TIDB_SCHEMA_REQUIRED.md, backend/MODEL_BINARIES_NOT_INCLUDED.md, and the backend source.
+3. Inspect the friend's frontend HTML/CSS/JS and enumerate every feature and every API request. Specifically inspect household profile, solar/rooftop details, weather and weather inputs, 11-feature prediction, daily/hourly generation, yield peaks, forecast, consumption, household energy balance, bill estimator, billing history, calendar, alerts, and settings.
+4. Inspect backend routes, Pydantic schemas, auth, DB connection/pooling, SQL queries, model loading, CORS, and requirements. Identify actual implemented behavior vs placeholders/reference-only code.
+5. Treat backend/reference_only/legacy_sqlite_api_reference.py as REFERENCE ONLY. It is not production code. Do not run it, import it, or copy SQLite connection/schema initialization into the final backend. Final persistence must use TiDB/MySQL only.
+6. Do not assume the TiDB database is live merely because connection code exists. The user must supply current local .env privately on their machine and may supply complete SHOW CREATE TABLE outputs. Never request or expose passwords, tokens, JWT secrets, or .env contents in chat or the frontend.
+
+SOURCE-OF-TRUTH AND PRESERVATION RULES
+- The friend's latest frontend ZIP is the UI/UX source of truth. Preserve its page layout, typography, CSS, animations, hero video/assets, calendar design, and interactions. Do not redesign or replace it unnecessarily.
+- The backend handoff is the base for FastAPI, TiDB connection, authentication, and rooftop prediction. Preserve the separate Phase-1 eight-feature workflow and rooftop eleven-feature workflow; never mix their schemas.
+- Rooftop model input order is exactly:
+  Irradiance_W_m2, Temperature_C, Relative_Humidity_pct, Wind_Speed_m_s, Sea_Level_Pressure_hPa, Visibility_km, Rainfall_mm, Hour, Month, DayOfYear, Rated_Capacity_kW.
+- The rooftop model returns hourly Energy_kWh estimates and uses same-hour observed weather. Do NOT describe it as a validated future forecast or day-ahead forecast. Open-Meteo weather retrieval alone is not a solar-generation forecast. If future-generation forecast UI exists, implement a separate defensible forecast pipeline only if the available data/model supports it; otherwise clearly label it unavailable/not validated rather than fabricating values.
+- Keep user-provided, measured, API-retrieved, model-predicted, and tariff-calculated values distinguishable in the UI and API.
+- Do not invent tariff rates, free-unit eligibility, net-metering/export credits, or missing SQL columns. Make tariff assumptions explicit and configurable.
+- Do not delete existing tables, user records, model artifacts, assets, or project functionality. No destructive migrations.
+- Keep credentials in backend/.env, excluded from ZIP/Git. Keep .env.example placeholders only. Keep TLS certificate and hostname verification enabled.
+
+INTEGRATION WORK
+1. Build an API contract map: frontend file/function -> HTTP method/path -> request schema -> response schema -> DB tables -> auth requirement.
+2. Identify all mismatches in URL, HTTP method, query/body parameters, field names, response shape, date/time zone, units, and authentication.
+3. Implement or correct FastAPI routes and TiDB SQL for all required features, based on the actual supplied DDL. Use parameterized SQL and per-user/per-household authorization. Do not trust a user_id sent by the browser; derive identity from the validated bearer token.
+4. Ensure the frontend calls the API using a single configurable API base URL. Do not put DB credentials in frontend JS. Add login/token handling only as required by the actual user flow, with safe token handling and clear unauthenticated states.
+5. Connect household profile and solar-system settings; consumption inputs/history; meter readings; energy balance/summary; bill estimates/history; calendar daily aggregates; alerts; prediction history; weather refresh/auto-fill; and all existing dashboard actions.
+6. Check calendar month navigation, date boundaries, timezone, empty states, loading states, validation, error handling, and refresh after create/update actions.
+7. Ensure prediction inputs are assembled in exact model feature order and use correct units. Rated capacity must come from the household/system profile or explicit validated user input. Never silently substitute sample values in production.
+8. Check CORS for the actual local frontend origin and intended deployment origins. Keep secrets server-side.
+
+TESTING — REQUIRED BEFORE CLAIMING COMPLETION
+- Run Python syntax/compile checks and import the FastAPI app.
+- Start backend and frontend locally using documented commands.
+- Test GET /health and GET /api/health/database. Report the actual DB response. If credentials/schema/network are unavailable, clearly mark live TiDB testing BLOCKED and give exact steps; do not claim connected.
+- Test auth registration/login/me if auth is in the intended user journey. Verify password hashing and authorization isolation.
+- Test rooftop prediction using the supplied model and exact 11 fields; verify a successful response and nonnegative output. Phase-1 prediction is separate and must be tested only if its model binary is present.
+- Test every frontend feature end-to-end: browser action -> request -> FastAPI -> TiDB read/write -> response -> UI update. Include successful and invalid-input cases.
+- Test that one user's records cannot be read/modified by another user.
+- Test weather endpoint and its mapping into UI fields. Do not conflate weather forecast with solar generation forecast.
+- Check browser console/network errors, broken assets, mobile layout, and all navigation/buttons.
+- Create a feature verification matrix with columns: UI present, API present, TiDB persistence, end-to-end test, result, blocker/evidence.
+
+DELIVERABLES
+1. One final integrated project ZIP with a clean, understandable folder structure.
+2. A README with exact Windows CMD and PowerShell setup/run instructions, required environment variables (names only), database setup, and local URLs.
+3. .env.example only; never include .env or secrets.
+4. A concise architecture and API contract document.
+5. A feature-by-feature verification report. Separate PASS, FAIL, NOT TESTED, and BLOCKED; cite actual test evidence.
+6. A list of remaining limitations and deployment prerequisites.
+7. Do not push to GitHub or deploy unless the user explicitly asks after reviewing the verified ZIP.
+
+FINAL RULE
+Do not tell the user that “everything is integrated” unless every required frontend feature has a matching backend implementation, required TiDB persistence, and a successful end-to-end test. If any schema, credential, model, tariff, or external-service input is missing, identify it precisely and finish all work that can safely be completed without inventing it.

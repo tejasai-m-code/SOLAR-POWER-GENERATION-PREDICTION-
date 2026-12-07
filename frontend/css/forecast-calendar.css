@@ -1,0 +1,756 @@
+/* Strictly scoped under .power-forecast-card — zero impact on surrounding page styles */
+.power-forecast-card {
+  --px: 3px;
+  --pfc-surface: #f7f6f2;
+  --pfc-header: #efefed;
+  --pfc-footer: #f2f1ed;
+  --pfc-drawer: #faf9f6;
+  --pfc-border: #d8d8d2;
+  --pfc-divider: #dcdcd6;
+  --pfc-hairline: #e7e6e0;
+  --pfc-text: #1f1f1d;
+  --pfc-muted: #52524d;
+  --pfc-subtle: #6e6e68;
+  --pfc-outside: #b8b8b0;
+  --pfc-high: #c89223;
+  --pfc-high-strong: #9a6b12;
+  --pfc-high-bg: #fbf5e6;
+  --pfc-low: #c2693f;
+  --pfc-low-strong: #a34e27;
+  --pfc-low-bg: #faf0eb;
+
+  --pfc-font-display: 'DM Sans', Arial, Helvetica, sans-serif;
+  --pfc-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, 'Courier New', monospace;
+  --pfc-font-sans: 'DM Sans', Arial, Helvetica, sans-serif;
+
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  text-align: left;
+  line-height: 1.4;
+  font-family: var(--pfc-font-sans);
+  color: var(--pfc-text);
+}
+
+.power-forecast-card *,
+.power-forecast-card *::before,
+.power-forecast-card *::after {
+  box-sizing: border-box;
+}
+
+.power-forecast-card .pfc-card-shadow {
+  filter: drop-shadow(4px 4px 0px rgba(24, 24, 22, 0.12));
+}
+
+/* Outer 2-step subtle pixel-notched border frame */
+.power-forecast-card .pfc-frame-outer {
+  padding: var(--px);
+  background: var(--pfc-border);
+  clip-path: polygon(
+    calc(var(--px) * 2) 0%,
+    calc(100% - var(--px) * 2) 0%,
+    calc(100% - var(--px) * 2) var(--px),
+    calc(100% - var(--px)) var(--px),
+    calc(100% - var(--px)) calc(var(--px) * 2),
+    100% calc(var(--px) * 2),
+    100% calc(100% - var(--px) * 2),
+    calc(100% - var(--px)) calc(100% - var(--px) * 2),
+    calc(100% - var(--px)) calc(100% - var(--px)),
+    calc(100% - var(--px) * 2) calc(100% - var(--px)),
+    calc(100% - var(--px) * 2) 100%,
+    calc(var(--px) * 2) 100%,
+    calc(var(--px) * 2) calc(100% - var(--px)),
+    var(--px) calc(100% - var(--px)),
+    var(--px) calc(100% - var(--px) * 2),
+    0% calc(100% - var(--px) * 2),
+    0% calc(var(--px) * 2),
+    var(--px) calc(var(--px) * 2),
+    var(--px) var(--px),
+    calc(var(--px) * 2) var(--px)
+  );
+}
+
+/* Inner card surface matching the stepped pixel silhouette */
+.power-forecast-card .pfc-frame-inner {
+  background: var(--pfc-surface);
+  clip-path: polygon(
+    var(--px) 0%,
+    calc(100% - var(--px)) 0%,
+    calc(100% - var(--px)) var(--px),
+    100% var(--px),
+    100% calc(100% - var(--px)),
+    calc(100% - var(--px)) calc(100% - var(--px)),
+    calc(100% - var(--px)) 100%,
+    var(--px) 100%,
+    var(--px) calc(100% - var(--px)),
+    0% calc(100% - var(--px)),
+    0% var(--px),
+    var(--px) var(--px)
+  );
+}
+
+/* 1. Header Band */
+.power-forecast-card .pfc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 36px;
+  background: var(--pfc-header);
+  border-bottom: 2px solid var(--pfc-divider);
+}
+
+.power-forecast-card .pfc-title {
+  margin: 0;
+  font-family: var(--pfc-font-display);
+  font-size: 1.32rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-subtitle {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--pfc-muted);
+}
+
+.power-forecast-card .pfc-solar-emblem {
+  width: 46px;
+  height: 38px;
+  flex: 0 0 auto;
+  image-rendering: pixelated;
+}
+
+/* 2. Calendar Body */
+.power-forecast-card .pfc-body {
+  padding: 28px 44px 24px;
+  background: var(--pfc-surface);
+}
+
+.power-forecast-card .pfc-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 26px;
+}
+
+.power-forecast-card .pfc-nav-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 8px;
+  color: var(--pfc-text);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.15s ease;
+}
+
+.power-forecast-card .pfc-nav-btn:hover:not(:disabled) {
+  opacity: 0.65;
+}
+
+.power-forecast-card .pfc-nav-btn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+.power-forecast-card .pfc-chevron-svg {
+  width: 8px;
+  height: 13px;
+  image-rendering: pixelated;
+}
+
+.power-forecast-card .pfc-month-label {
+  min-width: 168px;
+  text-align: center;
+  font-family: var(--pfc-font-mono);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--pfc-text);
+}
+
+/* Weekday Row */
+.power-forecast-card .pfc-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.power-forecast-card .pfc-weekday {
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--pfc-muted);
+}
+
+/* Date Grid */
+.power-forecast-card .pfc-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  row-gap: 14px;
+  column-gap: 8px;
+}
+
+.power-forecast-card .pfc-cell-slot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+}
+
+.power-forecast-card .pfc-cell-slot.is-outside {
+  color: var(--pfc-outside);
+  user-select: none;
+}
+
+.power-forecast-card .pfc-cell-slot.is-outside .pfc-day-num {
+  font-weight: 500;
+}
+
+.power-forecast-card .pfc-cell-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  width: 100%;
+  max-width: 48px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--pfc-text);
+  outline: none;
+}
+
+.power-forecast-card .pfc-cell-btn.is-high {
+  color: var(--pfc-high);
+}
+
+.power-forecast-card .pfc-cell-btn.is-low {
+  color: var(--pfc-low);
+}
+
+.power-forecast-card .pfc-cell-btn.is-selected.is-high {
+  color: var(--pfc-high-strong);
+}
+
+.power-forecast-card .pfc-cell-btn.is-selected.is-low {
+  color: var(--pfc-low-strong);
+}
+
+.power-forecast-card .pfc-cell-hover {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+.power-forecast-card .pfc-cell-btn:hover .pfc-cell-hover {
+  background: #ecebe5;
+}
+
+/* Selected cell 1-step pixel-notched border frame */
+.power-forecast-card .pfc-selected-shell {
+  width: 100%;
+  height: 100%;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--pfc-text);
+  clip-path: polygon(
+    3px 0%,
+    calc(100% - 3px) 0%,
+    calc(100% - 3px) 2px,
+    calc(100% - 2px) 2px,
+    calc(100% - 2px) 3px,
+    100% 3px,
+    100% calc(100% - 3px),
+    calc(100% - 2px) calc(100% - 3px),
+    calc(100% - 2px) calc(100% - 2px),
+    calc(100% - 3px) calc(100% - 2px),
+    calc(100% - 3px) 100%,
+    3px 100%,
+    3px calc(100% - 2px),
+    2px calc(100% - 2px),
+    2px calc(100% - 3px),
+    0% calc(100% - 3px),
+    0% 3px,
+    2px 3px,
+    2px 2px,
+    3px 2px
+  );
+}
+
+.power-forecast-card .pfc-cell-btn.is-high .pfc-selected-shell {
+  background: var(--pfc-high);
+}
+
+.power-forecast-card .pfc-cell-btn.is-low .pfc-selected-shell {
+  background: var(--pfc-low);
+}
+
+.power-forecast-card .pfc-selected-inner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #efedea;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+.power-forecast-card .pfc-cell-btn.is-high .pfc-selected-inner {
+  background: var(--pfc-high-bg);
+}
+
+.power-forecast-card .pfc-cell-btn.is-low .pfc-selected-inner {
+  background: var(--pfc-low-bg);
+}
+
+.power-forecast-card .pfc-day-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+}
+
+.power-forecast-card .pfc-day-num {
+  font-family: var(--pfc-font-mono);
+  font-size: 0.96rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.power-forecast-card .pfc-tier-dot {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 4px;
+  height: 4px;
+  background: currentColor;
+}
+
+/* 3. Footer Bar */
+.power-forecast-card .pfc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 36px;
+  background: var(--pfc-footer);
+  border-top: 2px solid var(--pfc-divider);
+}
+
+.power-forecast-card .pfc-legend {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.power-forecast-card .pfc-legend-dot {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+.power-forecast-card .pfc-legend-dot.is-high {
+  background: #d9a136;
+}
+
+.power-forecast-card .pfc-legend-dot.is-low {
+  background: #cc7a52;
+}
+
+.power-forecast-card .pfc-yield-pill {
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--pfc-text);
+  background: #e2e1dc;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+.power-forecast-card .pfc-yield-pill strong {
+  font-weight: 600;
+}
+
+/* 4. Minimalist Editorial Details Drawer */
+@keyframes pfcDrawerReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.power-forecast-card .pfc-drawer {
+  background: var(--pfc-drawer);
+  border-top: 1px solid var(--pfc-divider);
+  animation: pfcDrawerReveal 160ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.power-forecast-card .pfc-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 36px;
+  border-bottom: 1px solid var(--pfc-hairline);
+}
+
+.power-forecast-card .pfc-drawer-heading-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.power-forecast-card .pfc-drawer-title {
+  margin: 0;
+  font-family: var(--pfc-font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-drawer-sep {
+  color: #cccccc;
+  user-select: none;
+}
+
+.power-forecast-card .pfc-drawer-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--pfc-subtle);
+}
+
+.power-forecast-card .pfc-drawer-status.is-high {
+  color: var(--pfc-high-strong);
+}
+
+.power-forecast-card .pfc-drawer-status.is-low {
+  color: var(--pfc-low-strong);
+}
+
+.power-forecast-card .pfc-drawer-status-dot {
+  width: 6px;
+  height: 6px;
+  display: inline-block;
+  background: #8c8c85;
+}
+
+.power-forecast-card .pfc-drawer-status.is-high .pfc-drawer-status-dot {
+  background: #d9a136;
+}
+
+.power-forecast-card .pfc-drawer-status.is-low .pfc-drawer-status-dot {
+  background: #cc7a52;
+}
+
+.power-forecast-card .pfc-drawer-close {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  min-width: 32px;
+  min-height: 32px;
+  padding: 4px;
+  color: #787872;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s ease;
+}
+
+.power-forecast-card .pfc-drawer-close:hover {
+  color: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-drawer-close svg {
+  width: 11px;
+  height: 11px;
+  image-rendering: pixelated;
+}
+
+/* Hairline-Divided 3-Column Metrics */
+.power-forecast-card .pfc-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--pfc-hairline);
+  background: var(--pfc-surface);
+}
+
+.power-forecast-card .pfc-metric-cell {
+  padding: 14px 36px;
+  border-right: 1px solid var(--pfc-hairline);
+}
+
+.power-forecast-card .pfc-metric-cell:last-child {
+  border-right: 0;
+}
+
+.power-forecast-card .pfc-metric-label {
+  font-size: 0.72rem;
+  color: var(--pfc-subtle);
+}
+
+.power-forecast-card .pfc-metric-value {
+  margin-top: 4px;
+  font-family: var(--pfc-font-mono);
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-metric-value.is-high {
+  color: var(--pfc-high-strong);
+}
+
+.power-forecast-card .pfc-metric-value.is-low {
+  color: var(--pfc-low-strong);
+}
+
+.power-forecast-card .pfc-metric-unit {
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: var(--pfc-subtle);
+}
+
+.power-forecast-card .pfc-metric-sub {
+  font-family: var(--pfc-font-sans);
+  font-size: 0.76rem;
+  font-weight: 400;
+  color: var(--pfc-subtle);
+}
+
+/* Hourly Sparkline Curve */
+.power-forecast-card .pfc-curve-section {
+  padding: 16px 36px 18px;
+  background: var(--pfc-drawer);
+}
+
+.power-forecast-card .pfc-curve-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.75rem;
+  color: var(--pfc-subtle);
+}
+
+.power-forecast-card .pfc-curve-readout {
+  font-family: var(--pfc-font-mono);
+  font-size: 0.72rem;
+  color: var(--pfc-muted);
+}
+
+.power-forecast-card .pfc-curve-box {
+  height: 64px;
+  padding: 8px 8px 4px;
+  background: #f3f2ee;
+  border: 1px solid #e4e3dd;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  clip-path: polygon(
+    2px 0%,
+    calc(100% - 2px) 0%,
+    100% 2px,
+    100% calc(100% - 2px),
+    calc(100% - 2px) 100%,
+    2px 100%,
+    0% calc(100% - 2px),
+    0% 2px
+  );
+}
+
+.power-forecast-card .pfc-bar-col {
+  flex: 1 1 0%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.power-forecast-card .pfc-bar-track {
+  width: 100%;
+  flex: 1 1 auto;
+  display: flex;
+  align-items: flex-end;
+}
+
+.power-forecast-card .pfc-bar-fill {
+  width: 100%;
+  background: #7a7a73;
+  transition: background-color 0.15s ease, height 0.15s ease;
+  clip-path: polygon(
+    1.5px 0%,
+    calc(100% - 1.5px) 0%,
+    100% 1.5px,
+    100% 100%,
+    0% 100%,
+    0% 1.5px
+  );
+}
+
+.power-forecast-card .pfc-bar-fill.is-high {
+  background: #d9a136;
+}
+
+.power-forecast-card .pfc-bar-fill.is-low {
+  background: #cc7a52;
+}
+
+.power-forecast-card .pfc-bar-col.is-hovered .pfc-bar-fill {
+  background: var(--pfc-text);
+}
+
+.power-forecast-card .pfc-bar-col.is-hovered .pfc-bar-fill.is-high {
+  background: var(--pfc-high-strong);
+}
+
+.power-forecast-card .pfc-bar-col.is-hovered .pfc-bar-fill.is-low {
+  background: var(--pfc-low-strong);
+}
+
+.power-forecast-card .pfc-bar-hour {
+  font-family: var(--pfc-font-mono);
+  font-size: 0.6rem;
+  line-height: 1;
+  color: #8c8c85;
+}
+
+.power-forecast-card .pfc-bar-col.is-hovered .pfc-bar-hour {
+  color: var(--pfc-text);
+  font-weight: 600;
+}
+
+.power-forecast-card .pfc-drawer-tip {
+  margin: 12px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--pfc-muted);
+}
+
+@media (max-width: 600px) {
+  .power-forecast-card .pfc-header,
+  .power-forecast-card .pfc-footer,
+  .power-forecast-card .pfc-drawer-header,
+  .power-forecast-card .pfc-curve-section {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .power-forecast-card .pfc-body {
+    padding: 20px 16px 18px;
+  }
+
+  .power-forecast-card .pfc-metric-cell {
+    padding: 12px 16px;
+  }
+
+  .power-forecast-card .pfc-metric-sub {
+    display: none;
+  }
+}
+
+/* ---- Additions to the supplied design (accessibility + honesty label); all still scoped ---- */
+.power-forecast-card button { font: inherit; letter-spacing: normal; text-transform: none; box-shadow: none; }
+.power-forecast-card .pfc-cell-btn:focus-visible,
+.power-forecast-card .pfc-nav-btn:focus-visible,
+.power-forecast-card .pfc-drawer-close:focus-visible,
+.power-forecast-card .pfc-bar-col:focus-visible {
+  outline: 2px solid var(--pfc-text);
+  outline-offset: 2px;
+}
+.power-forecast-card .pfc-note {
+  margin: 0;
+  padding: 9px 36px;
+  font-family: var(--pfc-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--pfc-subtle);
+  background: var(--pfc-footer);
+  border-top: 1px solid var(--pfc-hairline);
+}
+.power-forecast-card .pfc-empty { margin: 0; padding: 18px 36px 20px; font-size: 0.85rem; color: var(--pfc-muted); }
+@media (max-width: 600px) { .power-forecast-card .pfc-note, .power-forecast-card .pfc-empty { padding-left: 18px; padding-right: 18px; } }
+@media (prefers-reduced-motion: reduce) {
+  .power-forecast-card .pfc-drawer { animation: none; }
+  .power-forecast-card * { transition: none !important; }
+}

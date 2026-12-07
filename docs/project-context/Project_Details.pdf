@@ -1,0 +1,3906 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 5685
+>>
+stream
+0.200025 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+10. 816.8899999999999864 Td
+(Project 1: Student Dropout Prediction and Intervention Prioritization) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000334421 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000334421 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Student Dropout Prediction and Intervention Prioritization) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000334421 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000334421 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Develop an early-warning system to identify students who may drop out of their educational program.) Tj
+T* (Use enrollment, academic, demographic, and financial information available in the dataset. Compare) Tj
+T* (classification models, handle class imbalance, identify important predictors, and prioritize students for) Tj
+T* (academic support. Exclude features unavailable at the intended prediction time.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9800000000334421 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9800000000334421 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 2: Crop Suitability Prediction Under Changing Soil and Weather Conditions) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9799999999731881 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9799999999731881 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Crop Suitability Prediction Under Changing Soil and Weather Conditions) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9799999999731881 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9799999999731881 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Develop a crop recommendation model using soil nutrients, pH, temperature, humidity, and rainfall) Tj
+T* (measurements. Compare classifiers and determine which features influence the recommended crop.) Tj
+T* (Test how predictions change when input measurements are perturbed within plausible ranges, and) Tj
+T* (identify conditions for which recommendations are unstable or poorly supported by training data.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9799999999731881 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9799999999731881 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5669
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 3: Road Accident Severity Prediction and Risk Factor Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000361138 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000361138 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Road Accident Severity Prediction and Risk Factor Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000361138 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000361138 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Develop a model that predicts accident severity from recorded weather, road, lighting, time, and) Tj
+T* (accident-related attributes. Investigate class imbalance, identify conditions associated with severe) Tj
+T* (accidents, and evaluate generalization to unseen locations or time periods. Use findings to prioritize) Tj
+T* (road-safety investigations rather than claiming the model can directly prevent accidents.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9800000000361138 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9800000000361138 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 4: Water Quality Classification and Abnormal Sample Identification) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9799999999808051 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9799999999808051 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Water Quality Classification and Abnormal Sample Identification) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9799999999808051 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9799999999808051 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Develop a water-quality assessment system that uses recorded chemical measurements to predict the) Tj
+T* (dataset's documented quality outcome, where available. Apply unsupervised learning to identify) Tj
+T* (unusual samples and compare these results with supervised predictions. Analyze influential chemical) Tj
+T* (parameters and investigate false alarms caused by unusual but valid measurements.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9799999999808051 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9799999999808051 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 5584
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 5: Solar Power Generation Prediction and Performance Deviation Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9799999999702322 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9799999999702322 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Solar Power Generation Prediction and Performance Deviation Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9799999999702322 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9799999999702322 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Develop a regression model that estimates solar power output from available environmental and) Tj
+T* (generation measurements. Identify periods when actual generation differs significantly from estimated) Tj
+T* (output and investigate possible associations with weather, time, or unusual readings. Evaluate on) Tj
+T* (unseen time periods and do not label deviations as equipment faults without supporting evidence.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9799999999702322 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9799999999702322 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 6: Smart Mobility Demand Forecasting and Capacity Allocation) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9799999999968918 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9799999999968918 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Smart Mobility Demand Forecasting and Capacity Allocation) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9799999999968918 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -44.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9799999999968918 -44.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Estimate shared-bicycle demand using time, weather, season, and holiday information. Group time) Tj
+T* (periods into demand profiles using clustering and use predictions to recommend when more or fewer) Tj
+T* (bicycles may be needed. Compare against a simple baseline and evaluate on later time periods.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 333.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 319.8899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 333.3899999999999864 459.9799999999968918 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 319.8899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 300.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 286.8899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 300.3899999999999864 459.9799999999968918 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 286.8899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 5579
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 7: Credit Default Risk Prediction with Cost-Sensitive Decisions) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.979999999995357 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.979999999995357 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Credit Default Risk Prediction with Cost-Sensitive Decisions) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.979999999995357 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.979999999995357 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Develop a credit-risk model that predicts whether a customer will default using financial and) Tj
+T* (repayment-history features. Compare classifiers and evaluate the impact of different decision) Tj
+T* (thresholds on missed defaults and false alarms. Construct an explicit cost matrix and select a) Tj
+T* (threshold that minimizes the assumed business cost.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.979999999995357 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.979999999995357 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 8: Banking Campaign Response Prediction and Contact Prioritization) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9800000000234945 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9800000000234945 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Banking Campaign Response Prediction and Contact Prioritization) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9800000000234945 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9800000000234945 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Predict whether a customer will subscribe to a term deposit following a banking campaign. Estimate) Tj
+T* (response probabilities from customer and campaign attributes, compare models, and prioritize) Tj
+T* (customers when the number of available calls is limited. Analyze the trade-off between contacting) Tj
+T* (more customers and achieving a higher response rate.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9800000000234945 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9800000000234945 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 5677
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 9: Loan Eligibility and Repayment Risk Decision Support) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000074078 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000074078 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Loan Eligibility and Repayment Risk Decision Support) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000074078 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -67.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000074078 -67.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Develop a two-stage decision-support prototype that predicts loan approval outcomes from historical) Tj
+T* (application attributes and then assesses repayment risk where suitable repayment labels are) Tj
+T* (available. Investigate influential features, evaluate false approvals and rejections under an explicit cost) Tj
+T* (framework, and test whether errors differ across applicant groups. Distinguish historical approval) Tj
+T* (prediction from future repayment-risk prediction.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 653.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 639.8899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 653.3899999999999864 459.9800000000074078 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 639.8899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 620.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 606.8899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 620.3899999999999864 459.9800000000074078 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 606.8899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 462.3899999999999864 Td
+(Project 10: Retail Product Demand Estimation and Stockout Risk Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 442.3899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 428.8899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 442.3899999999999864 459.9800000000072941 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 428.8899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 420.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 407.3899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 420.8899999999999864 459.9800000000072941 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 407.3899999999999864 Td
+(Retail Product Demand Estimation and Stockout Risk Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 387.8899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 374.3899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 387.8899999999999864 459.9800000000072941 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 374.3899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 366.3899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 352.8899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 366.3899999999999864 459.9800000000072941 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 352.8899999999999864 Td
+(Estimate product demand from historical sales records and identify products that may require) Tj
+T* (inventory attention. Use dates, product identifiers, and quantities to construct time-based demand) Tj
+T* (features. Compare regression approaches, evaluate on later periods, and create a stockout-risk) Tj
+T* (indicator based on an explicit inventory rule.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 310.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 296.8899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 310.3899999999999864 459.9800000000072941 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 296.8899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 277.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 263.8899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 277.3899999999999864 459.9800000000072941 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 263.8899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 5570
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 11: Product Return and Cancellation Pattern Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9799999999887632 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9799999999887632 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Product Return and Cancellation Pattern Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9799999999887632 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9799999999887632 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Identify transaction patterns associated with cancellations, returns, or negative quantities. Clean) Tj
+T* (transaction data, derive product and customer features, and investigate transaction characteristics) Tj
+T* (associated with cancellation-related records. Train a classifier only if a defensible target can be) Tj
+T* (constructed; otherwise focus on unsupervised pattern discovery.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9799999999887632 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9799999999887632 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 12: Agricultural Yield Prediction and Productivity Factor Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9800000000221871 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9800000000221871 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Agricultural Yield Prediction and Productivity Factor Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9800000000221871 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9800000000221871 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Estimate agricultural crop yield using historical agricultural and environmental data. Identify crop,) Tj
+T* (geographic, temporal, and weather-related predictors, engineer useful features, and compare) Tj
+T* (regression algorithms. Analyze errors across crop types or regions and identify groups with the) Tj
+T* (greatest estimation uncertainty.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9800000000221871 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9800000000221871 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 5585
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 13: Crop Recommendation with Model Confidence and Out-of-Range Detection) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9799999999898432 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9799999999898432 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Crop Recommendation with Model Confidence and Out-of-Range Detection) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9799999999898432 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9799999999898432 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Build a crop classifier from soil nutrients and weather-related variables. Compare classifiers, measure) Tj
+T* (class-wise performance, and test recommendation stability under input changes. Add a mechanism) Tj
+T* (that flags combinations unusual relative to training data instead of confidently recommending a crop) Tj
+T* (for every input.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9799999999898432 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9799999999898432 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 14: Air Quality Prediction and Pollution Episode Detection) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9800000000313958 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9800000000313958 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Air Quality Prediction and Pollution Episode Detection) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9800000000313958 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9800000000313958 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Predict a selected pollutant measurement using historical pollutant readings and relevant) Tj
+T* (environmental variables. Engineer lagged features if timestamps permit, evaluate on future periods,) Tj
+T* (and flag periods where observations differ substantially from model expectations. Analyze whether) Tj
+T* (flagged episodes reflect unusual pollution behavior or data limitations.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9800000000313958 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9800000000313958 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+17 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 18 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 5542
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 15: Electricity Demand Forecasting and Peak-Load Planning) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000111027 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000111027 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Electricity Demand Forecasting and Peak-Load Planning) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000111027 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000111027 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Estimate near-term electricity demand from historical power consumption and time-related features.) Tj
+T* (Compare traditional regression methods with a simple historical baseline, analyze errors during peak) Tj
+T* (periods, and investigate how forecast errors could affect an illustrative capacity-planning decision. Use) Tj
+T* (chronological validation.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 664.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 651.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 664.8899999999999864 459.9800000000111027 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 651.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 631.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 618.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 631.8899999999999864 459.9800000000111027 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 618.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 473.8899999999999864 Td
+(Project 16: Airfare Price Estimation and Fare Pattern Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 453.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 440.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 453.8899999999999864 459.9800000000096816 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 440.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 432.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 418.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 432.3899999999999864 459.9800000000096816 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 418.8899999999999864 Td
+(Airfare Price Estimation and Fare Pattern Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 399.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 385.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 399.3899999999999864 459.9800000000096816 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 385.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 377.8899999999999864 55.3000000000000043 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 364.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 377.8899999999999864 459.9800000000096816 -56. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 364.3899999999999864 Td
+(Estimate airfare from route, airline, journey-date, duration, stop-count, and booking-related attributes.) Tj
+T* (Compare regression algorithms, engineer date and categorical features, and analyze factors) Tj
+T* (associated with higher fares. Evaluate on held-out records and explain how collection dates and) Tj
+T* (market changes limit current-price predictions.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 321.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 308.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 321.8899999999999864 459.9800000000096816 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 308.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 288.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 275.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 288.8899999999999864 459.9800000000096816 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 275.3899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+19 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 20 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 5982
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 17: Integrated Urban Risk Analytics and Resource Prioritization System) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000431623 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000431623 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Integrated Urban Risk Analytics and Resource Prioritization System) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000431623 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -67.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000431623 -67.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Analyze an urban problem using a public dataset such as road accidents, air pollution, or public) Tj
+T* (service complaints. Perform two complementary tasks: predict a documented outcome using) Tj
+T* (supervised ML and discover recurring risk profiles using clustering. Compare algorithms, explain) Tj
+T* (factors associated with higher risk, validate on unseen data, and convert findings into a transparent) Tj
+T* (resource-prioritization strategy.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 653.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 639.8899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 653.3899999999999864 459.9800000000431623 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 639.8899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 620.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 606.8899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 620.3899999999999864 459.9800000000431623 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 606.8899999999999864 Td
+(13) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 462.3899999999999864 Td
+(Project 18: Hospital Readmission Risk and Contributing-Factor Analysis) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 442.3899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 428.8899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 442.3899999999999864 459.9799999999665943 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 428.8899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 420.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 407.3899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 420.8899999999999864 459.9799999999665943 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 407.3899999999999864 Td
+(Hospital Readmission Risk and Contributing-Factor Analysis) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 387.8899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 374.3899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 387.8899999999999864 459.9799999999665943 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 374.3899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 366.3899999999999864 55.3000000000000043 -90.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 352.8899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 366.3899999999999864 459.9799999999665943 -90.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 352.8899999999999864 Td
+(Hospitals often face challenges in identifying patients who are at a high risk of readmission after) Tj
+T* (discharge. Develop a Machine Learning-based decision-support system that uses historical,) Tj
+T* (de-identified patient records, including demographic details, previous hospital visits, diagnoses,) Tj
+T* (treatment information, and length of stay, to predict the likelihood of readmission within a defined) Tj
+T* (period. The system should identify the factors associated with readmission, compare model) Tj
+T* (performance across relevant patient subgroups, and highlight high-risk patient profiles that may benefit) Tj
+T* (from additional follow-up care.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 275.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 262.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 275.8899999999999864 459.9799999999665943 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 262.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 242.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 229.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 242.8899999999999864 459.9799999999665943 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 229.3899999999999864 Td
+(12) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+21 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 22 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 3027
+>>
+stream
+0.200025 w
+0. G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0. g
+10. 816.8899999999999864 Td
+(Project 19: Crop Stress and Irrigation Priority Decision Support) Tj
+ET
+0. G
+0.200025 w
+0. G
+0.200025 w
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+40. 796.8899999999999864 55.3000000000000043 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+45. 783.3899999999999864 Td
+() Tj
+ET
+0.1 0.74 0.61 rg
+0.78 G
+0. w
+0.1 0.74 0.61 rg
+95.3000000000000114 796.8899999999999864 459.9800000000470845 -21.5 re
+f
+BT
+/F2 10 Tf
+11.5 TL
+1. g
+100.3000000000000114 783.3899999999999864 Td
+(Content) Tj
+ET
+0. G
+0.200025 w
+1. g
+0.78 G
+0.1 w
+1. g
+40. 775.3899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 761.8899999999999864 Td
+(Project) Tj
+T* (Title) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 775.3899999999999864 459.9800000000470845 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 761.8899999999999864 Td
+(Crop Stress and Irrigation Priority Decision Support) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 742.3899999999999864 55.3000000000000043 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 728.8899999999999864 Td
+(Category) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 742.3899999999999864 459.9800000000470845 -21.5 re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 728.8899999999999864 Td
+(Web Development) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 720.8899999999999864 55.3000000000000043 -79. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 707.3899999999999864 Td
+(Problem) Tj
+T* (Statement) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 720.8899999999999864 459.9800000000470845 -79. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 707.3899999999999864 Td
+(Farmers often face limited water availability and need to prioritize irrigation for fields that are most) Tj
+T* (likely to experience crop stress. Develop a Machine Learning-based decision-support system that) Tj
+T* (analyzes soil moisture, temperature, humidity, rainfall, crop type, growth stage, and historical field) Tj
+T* (observations to estimate crop-stress risk. The system should rank fields according to their predicted) Tj
+T* (risk, identify the environmental and soil-related factors associated with crop stress, and recommend) Tj
+T* (irrigation priorities to support efficient water allocation.) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 641.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 628.3899999999999864 Td
+(Tech) Tj
+T* (Stack) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 641.8899999999999864 459.9800000000470845 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 628.3899999999999864 Td
+(Javascript,ML) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+40. 608.8899999999999864 55.3000000000000043 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+45. 595.3899999999999864 Td
+(Max) Tj
+T* (Groups) Tj
+ET
+1. g
+0.78 G
+0.1 w
+1. g
+95.3000000000000114 608.8899999999999864 459.9800000000470845 -33. re
+B
+BT
+/F1 10 Tf
+11.5 TL
+0.314 g
+100.3000000000000114 595.3899999999999864 Td
+(12) Tj
+ET
+0. G
+0.200025 w
+0.78 G
+0. w
+0. G
+0.200025 w
+0. G
+0.200025 w
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R ]
+/Count 10
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+29 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+30 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+31 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+32 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+33 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+34 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+35 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+36 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 23 0 R
+/F2 24 0 R
+/F3 25 0 R
+/F4 26 0 R
+/F5 27 0 R
+/F6 28 0 R
+/F7 29 0 R
+/F8 30 0 R
+/F9 31 0 R
+/F10 32 0 R
+/F11 33 0 R
+/F12 34 0 R
+/F13 35 0 R
+/F14 36 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+37 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20261104151801+05'30')
+>>
+endobj
+38 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 39
+0000000000 65535 f 
+0000055825 00000 n 
+0000057708 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000005889 00000 n 
+0000006026 00000 n 
+0000011747 00000 n 
+0000011884 00000 n 
+0000017520 00000 n 
+0000017658 00000 n 
+0000023290 00000 n 
+0000023429 00000 n 
+0000029159 00000 n 
+0000029298 00000 n 
+0000034921 00000 n 
+0000035060 00000 n 
+0000040698 00000 n 
+0000040837 00000 n 
+0000046432 00000 n 
+0000046571 00000 n 
+0000052606 00000 n 
+0000052745 00000 n 
+0000055943 00000 n 
+0000056069 00000 n 
+0000056200 00000 n 
+0000056334 00000 n 
+0000056472 00000 n 
+0000056596 00000 n 
+0000056725 00000 n 
+0000056857 00000 n 
+0000056993 00000 n 
+0000057121 00000 n 
+0000057248 00000 n 
+0000057377 00000 n 
+0000057510 00000 n 
+0000057612 00000 n 
+0000057961 00000 n 
+0000058047 00000 n 
+trailer
+<<
+/Size 39
+/Root 38 0 R
+/Info 37 0 R
+/ID [ <693549C8CA84F0030A088905754C7406> <693549C8CA84F0030A088905754C7406> ]
+>>
+startxref
+58151
+%%EOF

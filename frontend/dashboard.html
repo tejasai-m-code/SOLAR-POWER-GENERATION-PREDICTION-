@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f4">
+  <meta name="description" content="SolaRizz rooftop solar prediction dashboard. Prepare model inputs and review real predictions when the rooftop API is connected.">
+  <title>Prediction Dashboard — SolaRizz</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/scrollbar.css">
+  <link rel="stylesheet" href="css/refinement.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/integration.css">
+  <link rel="stylesheet" href="css/forecast-calendar.css">
+  <link rel="stylesheet" href="css/rooftop-pixel.css">
+  <link rel="stylesheet" href="css/household-analytics.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/dashboard.js"></script>
+  <script defer src="js/household-analytics.js"></script>
+  <script defer src="js/forecast-calendar.js"></script>
+  <script defer src="js/integration.js"></script>
+  <script defer src="js/scrollbar.js"></script>
+</head>
+<body class="dashboard-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header over-light" id="site-header" data-scrolled="false">
+    <div class="header-inner">
+      <a class="brand" href="index.html#home" aria-label="SolaRizz home"><span>Sola<span class="brand-rizz">Rizz</span><span class="brand-dot">.</span></span></a>
+      <nav class="desktop-navigation" aria-label="Main navigation">
+        <div class="nav-glass-group">
+          <a href="index.html#explore">Explore</a><span class="nav-separator" aria-hidden="true"></span>
+          <a href="index.html#how-it-works">How it works</a><span class="nav-separator" aria-hidden="true"></span>
+          <a href="index.html#insights">Insights</a>
+        </div>
+        <a class="nav-glass-single" href="index.html#about">About</a>
+        <a class="header-cta" href="#dashboard-form" aria-current="page">Dashboard <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="mobile-navigation">
+        <a class="header-cta" href="#dashboard-form" aria-current="page">Dashboard <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="index.html#explore">Explore</a>
+      <a href="index.html#how-it-works">How it works</a>
+      <a href="index.html#insights">Insights</a>
+      <a href="index.html#about">About</a>
+      <a href="#dashboard-form" aria-current="page">Prediction dashboard</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="dashboard-workspace" id="dashboard-form" aria-labelledby="input-title">
+      <div class="container">
+        <div class="dashboard-section-heading" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="section-marker">01 /</span> ROOFTOP DETAILS</p>
+            <h2 id="input-title">Start with the<br><span class="blue-text">right conditions.</span></h2>
+          </div>
+          <p>Enter your location and rated rooftop capacity—live weather and time features are fetched automatically behind the scenes to satisfy the retained rooftop model's 11-feature schema.</p>
+        </div>
+
+        <div class="dashboard-columns rpf-widget-root">
+          <form id="rooftop-prediction-form" class="rpf-card-shadow" novalidate>
+            <div class="rpf-frame-outer"><div class="rpf-frame-inner">
+              <div class="rpf-topbar"><strong>01 · ROOFTOP DETAILS</strong><span class="rpf-mono-tag">AUTO-WEATHER</span></div>
+              <div class="rpf-card-body">
+                <div class="rpf-field">
+                  <label class="rpf-label" for="location-search">LOCATION</label>
+                  <div class="rpf-mode-row">
+                    <button type="button" class="rpf-mode is-active" id="rpf-search-mode" aria-pressed="true">Search location</button>
+                    <button type="button" class="rpf-mode" id="rpf-coords-mode" aria-pressed="false">Coordinates</button>
+                    <button type="button" class="rpf-geolocate" id="btn-use-geolocation">◎ Use my location</button>
+                  </div>
+                  <div id="city-search-wrapper" class="rpf-autocomplete">
+                    <input type="search" id="location-search" placeholder="Search city or place…" autocomplete="off" aria-autocomplete="list" aria-controls="geocode-dropdown">
+                    <div id="geocode-dropdown" class="rpf-dropdown" role="listbox" hidden></div>
+                  </div>
+                  <div id="manual-coords-wrapper" class="rpf-coords" hidden>
+                    <label>Latitude<input type="number" id="input-latitude" step="any" min="-90" max="90" placeholder="e.g. 17.3850"></label>
+                    <label>Longitude<input type="number" id="input-longitude" step="any" min="-180" max="180" placeholder="e.g. 78.4867"></label>
+                    <button type="button" id="rpf-fetch-coords" class="rpf-secondary">Fetch weather</button>
+                  </div>
+                  <p id="location-status" class="rpf-feedback" role="status" aria-live="polite">Choose a location to load live weather.</p>
+                </div>
+                <div class="rpf-capacity-row">
+                  <label class="rpf-label" for="Rated_Capacity_kW">RATED ROOFTOP CAPACITY</label>
+                  <div class="rpf-capacity-input"><input id="Rated_Capacity_kW" name="Rated_Capacity_kW" type="number" min="0.001" step="0.1" placeholder="5.0" required><span>kW</span></div>
+                </div>
+                <div class="rpf-weather-strip" id="rpf-weather-strip" hidden>
+                  <div class="rpf-weather-tile rpf-chamfer" id="weather-sprite-slot" aria-hidden="true"></div>
+                  <div class="rpf-weather-copy"><strong id="weather-primary-line">Weather not loaded</strong><span id="weather-irradiance-line">Irradiance: — W/m²</span><small id="weather-local-time"></small></div>
+                </div>
+                <details class="rpf-details" id="advanced-params-details">
+                  <summary>Inspect or edit fetched weather inputs (10 auto-filled)</summary>
+                  <div class="rpf-advanced-grid">
+                    <label>Irradiance (W/m²)<input id="Irradiance_W_m2" name="Irradiance_W_m2" type="number" min="0" step="any" required></label>
+                    <label>Air temperature (°C)<input id="Temperature_C" name="Temperature_C" type="number" step="any" required></label>
+                    <label>Relative humidity (%)<input id="Relative_Humidity_pct" name="Relative_Humidity_pct" type="number" min="0" max="100" step="any" required></label>
+                    <label>Wind speed (m/s)<input id="Wind_Speed_m_s" name="Wind_Speed_m_s" type="number" min="0" step="any" required></label>
+                    <label>Sea-level pressure (hPa)<input id="Sea_Level_Pressure_hPa" name="Sea_Level_Pressure_hPa" type="number" min="0" step="any" required></label>
+                    <label>Visibility (km)<input id="Visibility_km" name="Visibility_km" type="number" min="0" step="any" required></label>
+                    <label>Rainfall (mm)<input id="Rainfall_mm" name="Rainfall_mm" type="number" min="0" step="any" required></label>
+                    <label>Hour (0–23)<input id="Hour" name="Hour" type="number" min="0" max="23" step="1" required></label>
+                    <label>Month (1–12)<input id="Month" name="Month" type="number" min="1" max="12" step="1" required></label>
+                    <label>Day of year (1–366)<input id="DayOfYear" name="DayOfYear" type="number" min="1" max="366" step="1" required></label>
+                    <label class="rpf-date-field">Prediction date (for timestamp alignment)<input id="prediction-date" type="date"></label>
+                  </div>
+                </details>
+                <div class="rpf-actions">
+                  <button class="rpf-primary" id="btn-calculate-prediction" type="submit">Calculate prediction ↗</button>
+                  <button class="rpf-secondary" id="rpf-reset" type="reset">Reset</button>
+                </div>
+                <p class="rpf-feedback" id="dashboard-form-feedback" role="status" aria-live="polite"></p>
+              </div>
+            </div></div>
+          </form>
+
+          <aside class="rpf-card-shadow rpf-result-card" aria-labelledby="result-title">
+            <div class="rpf-frame-outer"><div class="rpf-frame-inner">
+              <div class="rpf-topbar"><strong id="result-title">02 · GENERATION FORECAST</strong><div class="rpf-status-pills"><span id="api-status-badge" class="rpf-status neutral">API checking…</span><span id="db-status-badge" class="rpf-status neutral">DB checking…</span></div></div>
+              <div class="rpf-result-body">
+                <div class="rpf-output-icon" id="result-weather-sprite"></div>
+                <span class="rpf-result-kicker">ESTIMATED CURRENT-HOUR ENERGY</span>
+                <div class="dashboard-result-value rpf-output-value">— <span>kWh</span></div>
+                <p id="result-status-message">Choose a location and fetch current weather to prepare the rooftop model inputs.</p>
+                <div id="rpf-compatibility" class="rpf-compat rpf-chamfer" hidden>
+                  <div class="rpf-compat-heading"><span class="rpf-compat-dot"></span><strong id="rpf-compat-label"></strong><span class="rpf-insolation" id="rpf-insolation"></span></div>
+                  <p id="rpf-compat-summary"></p>
+                  <small>Weather-based location potential only; roof tilt, orientation and shading are not included.</small>
+                </div>
+              </div>
+              <div class="rpf-result-footer">
+                <div><span>MODEL</span><strong>Tuned XGBoost</strong></div>
+                <div><span>OUTPUT</span><strong>Energy_kWh</strong></div>
+                <div><span>SCHEMA</span><strong>11 features (10 auto)</strong></div>
+                <div><span>API / DATABASE</span><strong id="rpf-live-state">Checking…</strong></div>
+                <p>This is a model estimate, not a meter reading. It uses same-hour observed weather and is not a day-ahead forecast.</p>
+              </div>
+            </div></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-facts" aria-label="Rooftop model overview">
+      <div class="container dashboard-facts-grid">
+        <article class="dashboard-fact" data-reveal>
+          <span class="dashboard-fact-label">MODEL</span>
+          <strong>Tuned XGBoost</strong>
+          <small>Rooftop generation regression</small>
+        </article>
+        <article class="dashboard-fact" data-reveal>
+          <span class="dashboard-fact-label">INPUT CONTRACT</span>
+          <strong>11 features</strong>
+          <small>Weather, time and rated capacity</small>
+        </article>
+        <article class="dashboard-fact" data-reveal>
+          <span class="dashboard-fact-label">MODEL OUTPUT</span>
+          <strong>Hourly energy</strong>
+          <small>Energy_kWh · kWh per hour</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="dashboard-workspace ha-analytics-section" id="household-analytics" aria-labelledby="household-title">
+      <div class="ha-container">
+        <header class="ha-section-header">
+          <div><div class="ha-kicker">04 · HOUSEHOLD ANALYTICS</div><h2 id="household-title" class="ha-main-title">Your energy,<br>in context.</h2></div>
+          <p class="ha-header-desc">Save household consumption, profile details and your electricity tariff. Estimated generation and confirmed readings remain clearly separated.</p>
+        </header>
+        <div class="ha-grid-2">
+          <article class="ha-card-shadow"><div class="ha-frame-outer"><div class="ha-frame-inner">
+            <div class="ha-card-topbar"><span>01 · DAILY CONSUMPTION</span><span class="ha-card-tag">USER RECORDS</span></div>
+            <form id="ha-consumption-form" class="ha-card-body">
+              <label class="ha-label" for="ha-record-dt">DATE AND TIME</label><input type="datetime-local" id="ha-record-dt" name="timestamp" class="ha-input" required>
+              <label class="ha-label" for="ha-record-kwh">ENERGY CONSUMED (kWh)</label><input type="number" id="ha-record-kwh" name="energy_kwh" min="0" step="0.1" class="ha-input" required>
+              <div class="ha-action-row"><button type="submit" class="ha-btn">SAVE CONSUMPTION</button><span id="ha-consumption-msg" class="ha-feedback" role="status"></span></div>
+              <div id="ha-consumption-list" class="ha-records-list">Loading records…</div>
+            </form>
+          </div></div></article>
+          <article class="ha-card-shadow"><div class="ha-frame-outer"><div class="ha-frame-inner">
+            <div class="ha-card-topbar"><span>02 · HOUSEHOLD PROFILE</span><span class="ha-card-tag">SETTINGS</span></div>
+            <form id="ha-profile-form" class="ha-card-body">
+              <label class="ha-label" for="ha-house-name">HOUSEHOLD NAME</label><input type="text" id="ha-house-name" name="name" class="ha-input" maxlength="100" required>
+              <label class="ha-label" for="ha-house-city">CITY</label><input type="text" id="ha-house-city" name="city" class="ha-input" required>
+              <label class="ha-label" for="ha-house-state">STATE</label><input type="text" id="ha-house-state" name="state" class="ha-input" required>
+              <label class="ha-label" for="ha-house-cap">SOLAR CAPACITY (kW)</label><input type="number" id="ha-house-cap" name="capacity_kw" min="0.001" step="0.1" class="ha-input">
+              <label class="ha-label" for="ha-house-tariff">YOUR TARIFF (₹/kWh)</label><input type="number" id="ha-house-tariff" name="tariff_inr_kwh" min="0" step="0.01" class="ha-input">
+              <div class="ha-action-row"><button type="submit" class="ha-btn">SAVE PROFILE</button><span id="ha-profile-msg" class="ha-feedback" role="status"></span></div>
+            </form>
+          </div></div></article>
+        </div>
+        <div class="ha-grid-2 ha-mt-24">
+          <article class="ha-card-shadow"><div class="ha-frame-outer"><div class="ha-frame-inner">
+            <div class="ha-card-topbar"><span>03 · BILL ESTIMATOR</span><span class="ha-card-tag">USER TARIFF ONLY</span></div>
+            <form id="ha-bill-form" class="ha-card-body">
+              <label class="ha-label" for="ha-bill-kwh">CONSUMPTION (kWh)</label><input type="number" id="ha-bill-kwh" name="consumption_kwh" min="0" step="0.1" class="ha-input" required>
+              <div id="ha-bill-output" class="ha-bill-box">Enter consumption and save a household tariff to calculate an estimate.</div>
+              <button type="submit" class="ha-btn">CALCULATE ESTIMATE</button>
+              <div id="ha-bill-history" class="ha-records-list">Loading bill history…</div>
+            </form>
+          </div></div></article>
+          <article class="ha-card-shadow"><div class="ha-frame-outer"><div class="ha-frame-inner">
+            <div class="ha-card-topbar is-slate"><span>04 · ENERGY BALANCE &amp; ALERTS</span><span class="ha-live-tag"><span class="ha-live-dot"></span>LIVE DATA</span></div>
+            <div class="ha-card-body">
+              <div class="ha-stat-pair"><div class="ha-stat-tile"><span class="ha-stat-kicker">SAVED MODEL ESTIMATES</span><strong id="ha-est-gen-val" class="ha-stat-val">—</strong></div><div class="ha-stat-tile"><span class="ha-stat-kicker">RECORDED CONSUMPTION TOTAL</span><strong id="ha-latest-use-val" class="ha-stat-val">—</strong></div></div>
+              <div id="ha-energy-balance" class="ha-alert-item">Loading energy summary…</div>
+              <div id="ha-alerts-feed" class="ha-alerts-list">Loading alerts…</div>
+            </div>
+          </div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-workspace" id="solar-calendar" aria-labelledby="calendar-title">
+      <div class="container">
+        <div class="dashboard-section-heading"><div><p class="eyebrow"><span class="section-marker">05 /</span> SOLAR CALENDAR</p><h2 id="calendar-title">A month of<br><span class="blue-text">energy events.</span></h2></div><p>The calendar displays saved rooftop prediction records. Blank days mean no records are available, not zero generation.</p></div>
+        <div data-forecast-calendar></div><p id="calendar-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="dashboard-analysis ha-analytics-section ha-analysis-section" aria-labelledby="analysis-title">
+      <div class="ha-container">
+        <header class="ha-section-header">
+          <div>
+            <div class="ha-kicker"><span class="section-marker">02 /</span> ANALYSIS</div>
+            <h2 id="analysis-title" class="ha-main-title">Insights grounded<br>in <span class="blue-text">real outputs.</span></h2>
+          </div>
+          <p class="ha-header-desc">Compare recorded generation with matching model estimates, and review saved rooftop predictions. Only stored records are shown here; missing data is not treated as zero generation.</p>
+        </header>
+
+        <div class="ha-grid-2 ha-analysis-grid">
+          <article class="ha-card-shadow" data-reveal>
+            <div class="ha-frame-outer">
+              <div class="ha-frame-inner ha-analysis-frame">
+                <div class="ha-card-topbar">
+                  <span>01 · ACTUAL VS PREDICTED</span>
+                  <span class="ha-card-tag">EXACT-HOUR MATCH</span>
+                </div>
+                <div class="ha-card-body ha-analysis-card-body">
+                  <p class="ha-analysis-intro">Record measured solar generation for an exact timestamp. The backend can compare it with a saved prediction for the same hour.</p>
+                  <form id="generation-form" class="ha-analysis-form">
+                    <label class="ha-label" for="generation-timestamp">ACTUAL GENERATION TIMESTAMP</label>
+                    <input id="generation-timestamp" name="timestamp" type="datetime-local" class="ha-input" required>
+                    <label class="ha-label" for="generation-actual-kwh">ACTUAL GENERATION (kWh)</label>
+                    <input id="generation-actual-kwh" name="actual_energy_kwh" type="number" min="0" step="any" class="ha-input" required>
+                    <div class="ha-action-row">
+                      <button class="ha-btn" type="submit">SAVE ACTUAL GENERATION</button>
+                      <p id="generation-feedback" class="ha-feedback" role="status" aria-live="polite"></p>
+                    </div>
+                  </form>
+                  <div class="ha-analysis-output-wrap">
+                    <div class="ha-analysis-output-label">RECENT DEVIATION RECORDS</div>
+                    <div id="deviation-history" class="ha-alert-item" aria-live="polite">No matched deviations loaded.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ha-card-shadow" data-reveal>
+            <div class="ha-frame-outer">
+              <div class="ha-frame-inner ha-analysis-frame">
+                <div class="ha-card-topbar is-slate">
+                  <span>02 · PREDICTION HISTORY</span>
+                  <span class="ha-live-tag"><span class="ha-live-dot"></span>SAVED ESTIMATES</span>
+                </div>
+                <div class="ha-card-body ha-analysis-card-body">
+                  <p class="ha-analysis-intro">Saved rooftop model estimates appear here with their prediction timestamps and hourly energy values.</p>
+                  <div class="ha-analysis-history">
+                    <div class="ha-analysis-output-label">RECENT ROOFTOP PREDICTIONS</div>
+                    <div id="prediction-history" class="ha-records-list" aria-live="polite">Loading saved prediction records…</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-performance" aria-labelledby="performance-title">
+      <div class="container">
+        <div class="dashboard-section-heading" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="section-marker">03 /</span> MODEL EVALUATION</p>
+            <h2 id="performance-title">Know how the model<br><span class="blue-text">performed.</span></h2>
+          </div>
+          <p>These are the saved validation metrics from the rooftop model's historical evaluation. They are not live predictions and do not guarantee performance at a new installation.</p>
+        </div>
+
+        <div class="dashboard-metrics-grid">
+          <article class="dashboard-metric" data-reveal><span>VALIDATION MAE</span><strong>2.81 <small>kWh</small></strong><p>Mean absolute error</p></article>
+          <article class="dashboard-metric" data-reveal><span>VALIDATION RMSE</span><strong>7.14 <small>kWh</small></strong><p>Root mean squared error</p></article>
+          <article class="dashboard-metric" data-reveal><span>VALIDATION R²</span><strong>0.672</strong><p>Coefficient of determination</p></article>
+        </div>
+        <p class="dashboard-metrics-note">Evaluation snapshot: HKUST rooftop PV and weather data, Hong Kong, 2021–2023. Validation metrics are taken from the committed rooftop model metadata.</p>
+      </div>
+    </section>
+
+    <section class="dashboard-model-note" aria-labelledby="model-note-title">
+      <div class="container dashboard-model-note-inner" data-reveal>
+        <div>
+          <p class="eyebrow"><span class="section-marker">MODEL NOTES /</span> READ BEFORE INTERPRETING</p>
+          <h2 id="model-note-title">Context matters<br>as much as the <span class="blue-text">estimate.</span></h2>
+        </div>
+        <div class="model-note-copy">
+          <p>The rooftop model was trained using selected PV sites from HKUST in Hong Kong over 2021–2023. It has not been locally validated for Hyderabad installations.</p>
+          <p>Its inputs use same-hour observed weather measurements, not future weather forecasts. Prediction deviations should be treated as signals to investigate, not proof of equipment faults.</p>
+          <a class="text-link" href="index.html#how-it-works">Understand how SolaRizz works <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="scroll-indicator" id="scroll-indicator"><div class="sun-track-hit" aria-hidden="true"></div><div class="sun-glow" id="sun-glow"></div><div class="sun-track" id="sun-track"></div><div class="sun-sprite" id="sun-sprite" role="scrollbar" tabindex="0" aria-label="Page scroll position" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-controls="main-content"><svg viewBox="0 0 40 40" shape-rendering="crispEdges" aria-hidden="true"><defs><g id="ray-shallow"><rect x="32" y="27" width="2" height="2"/><rect x="34" y="28" width="2" height="2"/><rect x="36" y="29" width="2" height="2"/></g><g id="ray-steep"><rect x="27" y="32" width="2" height="2"/><rect x="28" y="34" width="2" height="2"/><rect x="29" y="36" width="2" height="2"/></g></defs><g fill="currentColor"><path d="M17 9H23V10H26V11H28V12H29V13H30V16H31V24H30V27H29V28H28V29H26V30H23V31H17V30H14V29H12V28H11V27H10V24H9V16H10V13H11V12H12V11H14V10H17Z"/><rect x="19" y="0" width="2" height="7"/><rect x="33" y="19" width="7" height="2"/><rect x="19" y="33" width="2" height="7"/><rect x="0" y="19" width="7" height="2"/><use href="#ray-shallow"/><use href="#ray-steep"/><g transform="translate(40 0) scale(-1 1)"><use href="#ray-shallow"/><use href="#ray-steep"/></g><g transform="translate(0 40) scale(1 -1)"><use href="#ray-shallow"/><use href="#ray-steep"/></g><g transform="translate(40 40) scale(-1 -1)"><use href="#ray-shallow"/><use href="#ray-steep"/></g></g></svg></div></div>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div>
+        <a class="footer-brand" href="index.html#home">Sola<span>Rizz</span><b>.</b></a>
+        <p>A little more clarity.<br>A brighter energy future.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h3>Explore</h3>
+          <a href="index.html#explore">What we do</a>
+          <a href="index.html#how-it-works">How it works</a>
+        </div>
+        <div>
+          <h3>Discover</h3>
+          <a href="index.html#insights">Insights</a>
+          <a href="index.html#about">About the project</a>
+          <a href="index.html#home">Back to top</a>
+          <a class="footer-prediction-link" href="dashboard.html" aria-current="page">PREDICTION <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© <span id="current-year">2026</span> SolaRizz · Student project</span>
+      <span>Built for a brighter tomorrow ☀</span>
+    </div>
+    <img class="footer-landscape" src="assets/footer/solarizz-footer-refined.webp" alt="" aria-hidden="true" loading="lazy">
+  </footer>
+</body>
+</html>
