@@ -1,0 +1,8 @@
+﻿{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "index.py": {
+      "includeFiles": "{rooftop_ml/rooftop_artifacts/**,certs/isrgrootx1.pem}"
+    }
+  }
+}
